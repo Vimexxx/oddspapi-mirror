@@ -1,0 +1,3878 @@
+{
+  "ok": true,
+  "fixtureId": "od164000453466359",
+  "data": {
+    "fixtureId": "od164000453466359",
+    "participant1Id": 441600026897,
+    "participant2Id": 441600028059,
+    "sportId": 16,
+    "tournamentId": 400045,
+    "seasonId": 4400015675,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-02T12:00:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-02T06:09:15.411Z",
+    "externalProviders": {
+      "betradarId": null,
+      "mollybetId": null,
+      "opticoddsId": "20261202B06E0332",
+      "lsportsId": null,
+      "txoddsId": null,
+      "sofascoreId": 17631721,
+      "betgeniusId": null,
+      "flashscoreId": null,
+      "pinnacleId": null,
+      "oddinId": 3466359
+    },
+    "statusName": "Pre-Game",
+    "participant1Name": "old blood",
+    "participant2Name": "Legends Gaming",
+    "sportName": "ESport Dota",
+    "tournamentSlug": "dota-2-esports-pro-circuit",
+    "categorySlug": "dota-2",
+    "categoryName": "Dota 2",
+    "tournamentName": "Esports Pro Circuit",
+    "bookmakerOdds": {
+      "bwin": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "5:1437475",
+        "fixturePath": "https://sports.bwin.com/en/sports/events/5:1437475",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "80212526",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446218&type=Single",
+                    "bookmakerOutcomeId": "191446218",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.725Z",
+                    "changedAt": "2026-12-02T07:19:10.942Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.8,
+                    "priceAmerican": "180",
+                    "priceFractional": "9/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446219&type=Single",
+                    "bookmakerOutcomeId": "191446219",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.725Z",
+                    "changedAt": "2026-12-02T07:19:10.942Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.39,
+                    "priceAmerican": "-256",
+                    "priceFractional": "39/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "80212529",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446224&type=Single",
+                    "bookmakerOutcomeId": "191446224",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.777Z",
+                    "changedAt": "2026-12-02T07:19:06.819Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.45,
+                    "priceAmerican": "145",
+                    "priceFractional": "29/20",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446225&type=Single",
+                    "bookmakerOutcomeId": "191446225",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.725Z",
+                    "changedAt": "2026-12-02T07:19:10.942Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.5,
+                    "priceAmerican": "-200",
+                    "priceFractional": "1/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "80212520",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446206&type=Single",
+                    "bookmakerOutcomeId": "191446206",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.777Z",
+                    "changedAt": "2026-12-02T07:19:06.819Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446207&type=Single",
+                    "bookmakerOutcomeId": "191446207",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.725Z",
+                    "changedAt": "2026-12-02T07:19:10.942Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.49,
+                    "priceAmerican": "-204",
+                    "priceFractional": "49/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "80212524",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446214&type=Single",
+                    "bookmakerOutcomeId": "191446214",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.725Z",
+                    "changedAt": "2026-12-02T07:19:10.942Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.37,
+                    "priceAmerican": "137",
+                    "priceFractional": "137/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446215&type=Single",
+                    "bookmakerOutcomeId": "191446215",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.725Z",
+                    "changedAt": "2026-12-02T07:19:10.942Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.52,
+                    "priceAmerican": "-192",
+                    "priceFractional": "13/25",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "bwin.dk": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "5:1437475",
+        "fixturePath": "https://sports.bwin.dk/en/sports/events/5:1437475",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "80212526",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.dk/en/sports/events/5:1437475?options=5:1437475-80212526-191446218&type=Single",
+                    "bookmakerOutcomeId": "191446218",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:19:49.258Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.8,
+                    "priceAmerican": "180",
+                    "priceFractional": "9/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.dk/en/sports/events/5:1437475?options=5:1437475-80212526-191446219&type=Single",
+                    "bookmakerOutcomeId": "191446219",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:19:49.258Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.39,
+                    "priceAmerican": "-256",
+                    "priceFractional": "39/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "80212529",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.dk/en/sports/events/5:1437475?options=5:1437475-80212529-191446224&type=Single",
+                    "bookmakerOutcomeId": "191446224",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:19:49.258Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.45,
+                    "priceAmerican": "145",
+                    "priceFractional": "29/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.dk/en/sports/events/5:1437475?options=5:1437475-80212529-191446225&type=Single",
+                    "bookmakerOutcomeId": "191446225",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:19:49.258Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.5,
+                    "priceAmerican": "-200",
+                    "priceFractional": "1/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "80212520",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.dk/en/sports/events/5:1437475?options=5:1437475-80212520-191446206&type=Single",
+                    "bookmakerOutcomeId": "191446206",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:19:49.258Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.dk/en/sports/events/5:1437475?options=5:1437475-80212520-191446207&type=Single",
+                    "bookmakerOutcomeId": "191446207",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:19:49.258Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.49,
+                    "priceAmerican": "-204",
+                    "priceFractional": "49/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "80212524",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.dk/en/sports/events/5:1437475?options=5:1437475-80212524-191446214&type=Single",
+                    "bookmakerOutcomeId": "191446214",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:19:49.258Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.37,
+                    "priceAmerican": "137",
+                    "priceFractional": "137/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.dk/en/sports/events/5:1437475?options=5:1437475-80212524-191446215&type=Single",
+                    "bookmakerOutcomeId": "191446215",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:19:49.258Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.52,
+                    "priceAmerican": "-192",
+                    "priceFractional": "13/25",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "bwin.es": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "5:1437475",
+        "fixturePath": "https://sports.bwin.es/en/sports/events/5:1437475",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "80212526",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.es/en/sports/events/5:1437475?options=5:1437475-80212526-191446218&type=Single",
+                    "bookmakerOutcomeId": "191446218",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.477Z",
+                    "changedAt": "2026-12-02T07:19:10.702Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.8,
+                    "priceAmerican": "180",
+                    "priceFractional": "9/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.es/en/sports/events/5:1437475?options=5:1437475-80212526-191446219&type=Single",
+                    "bookmakerOutcomeId": "191446219",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.477Z",
+                    "changedAt": "2026-12-02T07:19:10.702Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.39,
+                    "priceAmerican": "-256",
+                    "priceFractional": "39/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "80212529",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.es/en/sports/events/5:1437475?options=5:1437475-80212529-191446224&type=Single",
+                    "bookmakerOutcomeId": "191446224",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.550Z",
+                    "changedAt": "2026-12-02T07:19:06.677Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.45,
+                    "priceAmerican": "145",
+                    "priceFractional": "29/20",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.es/en/sports/events/5:1437475?options=5:1437475-80212529-191446225&type=Single",
+                    "bookmakerOutcomeId": "191446225",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.477Z",
+                    "changedAt": "2026-12-02T07:19:10.702Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.5,
+                    "priceAmerican": "-200",
+                    "priceFractional": "1/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "80212520",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.es/en/sports/events/5:1437475?options=5:1437475-80212520-191446206&type=Single",
+                    "bookmakerOutcomeId": "191446206",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.549Z",
+                    "changedAt": "2026-12-02T07:19:06.677Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.es/en/sports/events/5:1437475?options=5:1437475-80212520-191446207&type=Single",
+                    "bookmakerOutcomeId": "191446207",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.477Z",
+                    "changedAt": "2026-12-02T07:19:10.702Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.49,
+                    "priceAmerican": "-204",
+                    "priceFractional": "49/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "80212524",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.es/en/sports/events/5:1437475?options=5:1437475-80212524-191446214&type=Single",
+                    "bookmakerOutcomeId": "191446214",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.477Z",
+                    "changedAt": "2026-12-02T07:19:10.702Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.37,
+                    "priceAmerican": "137",
+                    "priceFractional": "137/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.bwin.es/en/sports/events/5:1437475?options=5:1437475-80212524-191446215&type=Single",
+                    "bookmakerOutcomeId": "191446215",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.477Z",
+                    "changedAt": "2026-12-02T07:19:10.702Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.52,
+                    "priceAmerican": "-192",
+                    "priceFractional": "13/25",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "hardrockbet": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "2618387789647053232",
+        "fixturePath": "https://app.hardrock.bet/home/competition/e/2618387789647053232",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "6806693473486504345",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "859690165543764377",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:01:16.975Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.6,
+                    "priceAmerican": "160",
+                    "priceFractional": "8/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "4359831500940771737",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:01:16.975Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.444,
+                    "priceAmerican": "-225",
+                    "priceFractional": "4/9",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "7455211819827855764",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "801143370387947924",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:01:16.975Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.3,
+                    "priceAmerican": "130",
+                    "priceFractional": "13/10",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "2252146875331379604",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:01:16.975Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.556,
+                    "priceAmerican": "-180",
+                    "priceFractional": "5/9",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "4536879261291774354",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "5647016569438601618",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:01:16.975Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.3,
+                    "priceAmerican": "130",
+                    "priceFractional": "13/10",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "3972521932986909074",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:01:16.975Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.556,
+                    "priceAmerican": "-180",
+                    "priceFractional": "5/9",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "kalshi": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "KXDOTA2GAME-26DEC020700LEGOLD",
+        "fixturePath": "https://kalshi.com/markets/kxdota2game/e#kxdota2game-26dec020700legold",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "KXDOTA2GAME-26DEC020700LEGOLD",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2game-26dec020700legold?marketTicker=kxdota2game-26dec020700legold-old",
+                    "bookmakerOutcomeId": "KXDOTA2GAME-26DEC020700LEGOLD-OLD:yes",
+                    "bookmakerChangedAt": "2026-12-02T08:07:28.994Z",
+                    "changedAt": "2026-12-02T08:07:29.100Z",
+                    "limit": 10.64,
+                    "playerName": null,
+                    "price": 3.571,
+                    "priceAmerican": "257",
+                    "priceFractional": "18/7",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.28,
+                          "limit": 10.64,
+                          "price": 3.571,
+                          "size": 38
+                        },
+                        {
+                          "cents": 0.32,
+                          "limit": 17.6,
+                          "price": 3.125,
+                          "size": 55
+                        },
+                        {
+                          "cents": 0.33,
+                          "limit": 119.46,
+                          "price": 3.03,
+                          "size": 362
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2GAME-26DEC020700LEGOLD-OLD:no",
+                      "lay": [
+                        {
+                          "cents": 0.73,
+                          "limit": 45.99,
+                          "price": 1.37,
+                          "size": 63
+                        },
+                        {
+                          "cents": 0.74,
+                          "limit": 45.14,
+                          "price": 1.351,
+                          "size": 61
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 11.25,
+                          "price": 1.333,
+                          "size": 15
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2game-26dec020700legold?marketTicker=kxdota2game-26dec020700legold-leg",
+                    "bookmakerOutcomeId": "KXDOTA2GAME-26DEC020700LEGOLD-LEG:yes",
+                    "bookmakerChangedAt": "2026-12-02T08:06:03.102Z",
+                    "changedAt": "2026-12-02T08:06:03.185Z",
+                    "limit": 115.44,
+                    "playerName": null,
+                    "price": 1.351,
+                    "priceAmerican": "-285",
+                    "priceFractional": "33/94",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.74,
+                          "limit": 115.44,
+                          "price": 1.351,
+                          "size": 156
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 15,
+                          "price": 1.333,
+                          "size": 20
+                        },
+                        {
+                          "cents": 0.76,
+                          "limit": 200.64,
+                          "price": 1.316,
+                          "size": 264
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2GAME-26DEC020700LEGOLD-LEG:no",
+                      "lay": [
+                        {
+                          "cents": 0.29,
+                          "limit": 2.03,
+                          "price": 3.448,
+                          "size": 7
+                        },
+                        {
+                          "cents": 0.3,
+                          "limit": 6,
+                          "price": 3.333,
+                          "size": 20
+                        },
+                        {
+                          "cents": 0.31,
+                          "limit": 6.21,
+                          "price": 3.226,
+                          "size": 20.04
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "163": {
+            "bookmakerMarketId": "KXDOTA2TOTALMAPS-26DEC020700LEGOLD",
+            "marketActive": true,
+            "outcomes": {
+              "163": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2totalmaps-26dec020700legold?marketTicker=kxdota2totalmaps-26dec020700legold-3",
+                    "bookmakerOutcomeId": "KXDOTA2TOTALMAPS-26DEC020700LEGOLD-3:yes",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T05:22:19.789Z",
+                    "limit": 1.98,
+                    "playerName": null,
+                    "price": 1.01,
+                    "priceAmerican": "-10000",
+                    "priceFractional": "1/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.99,
+                          "limit": 1.98,
+                          "price": 1.01,
+                          "size": 2
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2TOTALMAPS-26DEC020700LEGOLD-3:no",
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "164": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2totalmaps-26dec020700legold?marketTicker=kxdota2totalmaps-26dec020700legold-3",
+                    "bookmakerOutcomeId": "KXDOTA2TOTALMAPS-26DEC020700LEGOLD-3:no",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T05:22:19.789Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [],
+                      "bookmakerLayOutcomeId": "KXDOTA2TOTALMAPS-26DEC020700LEGOLD-3:yes",
+                      "lay": [
+                        {
+                          "cents": 0.99,
+                          "limit": 1.98,
+                          "price": 1.01,
+                          "size": 2
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "KXDOTA2MAP-26DEC020700LEGOLD-1",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2map-26dec020700legold-1?marketTicker=kxdota2map-26dec020700legold-1-old",
+                    "bookmakerOutcomeId": "KXDOTA2MAP-26DEC020700LEGOLD-1-OLD:yes",
+                    "bookmakerChangedAt": "2026-12-02T08:04:49.627Z",
+                    "changedAt": "2026-12-02T08:04:49.755Z",
+                    "limit": 52.64,
+                    "playerName": null,
+                    "price": 2.128,
+                    "priceAmerican": "113",
+                    "priceFractional": "97/86",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.47,
+                          "limit": 52.64,
+                          "price": 2.128,
+                          "size": 112
+                        },
+                        {
+                          "cents": 0.51,
+                          "limit": 44.88,
+                          "price": 1.961,
+                          "size": 88
+                        },
+                        {
+                          "cents": 0.53,
+                          "limit": 5.3,
+                          "price": 1.887,
+                          "size": 10
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2MAP-26DEC020700LEGOLD-1-OLD:no",
+                      "lay": [
+                        {
+                          "cents": 0.7,
+                          "limit": 11.2,
+                          "price": 1.429,
+                          "size": 16
+                        },
+                        {
+                          "cents": 0.71,
+                          "limit": 44.02,
+                          "price": 1.408,
+                          "size": 62
+                        },
+                        {
+                          "cents": 0.74,
+                          "limit": 65.12,
+                          "price": 1.351,
+                          "size": 88
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2map-26dec020700legold-1?marketTicker=kxdota2map-26dec020700legold-1-leg",
+                    "bookmakerOutcomeId": "KXDOTA2MAP-26DEC020700LEGOLD-1-LEG:yes",
+                    "bookmakerChangedAt": "2026-12-02T08:01:01.200Z",
+                    "changedAt": "2026-12-02T08:01:01.295Z",
+                    "limit": 78.4,
+                    "playerName": null,
+                    "price": 1.429,
+                    "priceAmerican": "-233",
+                    "priceFractional": "3/7",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.7,
+                          "limit": 78.4,
+                          "price": 1.429,
+                          "size": 112
+                        },
+                        {
+                          "cents": 0.77,
+                          "limit": 15.4,
+                          "price": 1.299,
+                          "size": 20
+                        },
+                        {
+                          "cents": 0.79,
+                          "limit": 0.79,
+                          "price": 1.266,
+                          "size": 1
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2MAP-26DEC020700LEGOLD-1-LEG:no",
+                      "lay": [
+                        {
+                          "cents": 0.46,
+                          "limit": 4.14,
+                          "price": 2.174,
+                          "size": 9
+                        },
+                        {
+                          "cents": 0.47,
+                          "limit": 29.14,
+                          "price": 2.128,
+                          "size": 62
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 5.4,
+                          "price": 1.852,
+                          "size": 10
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "KXDOTA2MAP-26DEC020700LEGOLD-2",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2map-26dec020700legold-2?marketTicker=kxdota2map-26dec020700legold-2-old",
+                    "bookmakerOutcomeId": "KXDOTA2MAP-26DEC020700LEGOLD-2-OLD:yes",
+                    "bookmakerChangedAt": "2026-12-02T08:01:54.110Z",
+                    "changedAt": "2026-12-02T08:01:54.185Z",
+                    "limit": 52.64,
+                    "playerName": null,
+                    "price": 2.128,
+                    "priceAmerican": "113",
+                    "priceFractional": "97/86",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.47,
+                          "limit": 52.64,
+                          "price": 2.128,
+                          "size": 112
+                        },
+                        {
+                          "cents": 0.53,
+                          "limit": 5.3,
+                          "price": 1.887,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.64,
+                          "limit": 6.4,
+                          "price": 1.562,
+                          "size": 10
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2MAP-26DEC020700LEGOLD-2-OLD:no",
+                      "lay": [
+                        {
+                          "cents": 0.7,
+                          "limit": 11.2,
+                          "price": 1.429,
+                          "size": 16
+                        },
+                        {
+                          "cents": 0.71,
+                          "limit": 44.02,
+                          "price": 1.408,
+                          "size": 62
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 7.5,
+                          "price": 1.333,
+                          "size": 10
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2map-26dec020700legold-2?marketTicker=kxdota2map-26dec020700legold-2-leg",
+                    "bookmakerOutcomeId": "KXDOTA2MAP-26DEC020700LEGOLD-2-LEG:yes",
+                    "bookmakerChangedAt": "2026-12-02T08:01:01.202Z",
+                    "changedAt": "2026-12-02T08:01:01.295Z",
+                    "limit": 78.4,
+                    "playerName": null,
+                    "price": 1.429,
+                    "priceAmerican": "-233",
+                    "priceFractional": "3/7",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.7,
+                          "limit": 78.4,
+                          "price": 1.429,
+                          "size": 112
+                        },
+                        {
+                          "cents": 0.77,
+                          "limit": 15.4,
+                          "price": 1.299,
+                          "size": 20
+                        },
+                        {
+                          "cents": 0.79,
+                          "limit": 0.79,
+                          "price": 1.266,
+                          "size": 1
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2MAP-26DEC020700LEGOLD-2-LEG:no",
+                      "lay": [
+                        {
+                          "cents": 0.46,
+                          "limit": 4.14,
+                          "price": 2.174,
+                          "size": 9
+                        },
+                        {
+                          "cents": 0.47,
+                          "limit": 29.14,
+                          "price": 2.128,
+                          "size": 62
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 5.4,
+                          "price": 1.852,
+                          "size": 10
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "mansion88": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "15310884",
+        "fixturePath": "https://msports.ms7745.com/app/v2/15310884",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "GT12:3",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "GT12:3:1",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:09:13.945Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.78,
+                    "priceAmerican": "178",
+                    "priceFractional": "89/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "GT12:3:3",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:09:13.945Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.37,
+                    "priceAmerican": "-270",
+                    "priceFractional": "37/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "163": {
+            "bookmakerMarketId": "GT5:2",
+            "marketActive": true,
+            "outcomes": {
+              "163": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "GT5:2:1",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:09:13.945Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.01,
+                    "priceAmerican": "101",
+                    "priceFractional": "101/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "164": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "GT5:2:2",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:09:13.945Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.62,
+                    "priceAmerican": "-161",
+                    "priceFractional": "31/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1637": {
+            "bookmakerMarketId": "GT0:1",
+            "marketActive": true,
+            "outcomes": {
+              "1637": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "GT0:1:1",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:09:13.945Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.57,
+                    "priceAmerican": "-175",
+                    "priceFractional": "57/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1638": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "GT0:1:2",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:09:13.945Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.09,
+                    "priceAmerican": "109",
+                    "priceFractional": "109/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "marathonbet": {
+        "bookmakerIsActive": false,
+        "bookmakerFixtureId": "33463450",
+        "fixturePath": "https://new.marathonbet.com/en/sport/event/33463450",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "3761265839",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "8532645596",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:29:07.806Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.62,
+                    "priceAmerican": "162",
+                    "priceFractional": "81/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "8532645595",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:29:07.806Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.43,
+                    "priceAmerican": "-233",
+                    "priceFractional": "43/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "3761266665",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "8532647452",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:29:07.806Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.26,
+                    "priceAmerican": "126",
+                    "priceFractional": "63/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "8532647449",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:29:07.806Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.57,
+                    "priceAmerican": "-175",
+                    "priceFractional": "57/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "3761266666",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "8532647451",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:29:07.806Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.26,
+                    "priceAmerican": "126",
+                    "priceFractional": "63/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "8532647450",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T07:29:07.806Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.57,
+                    "priceAmerican": "-175",
+                    "priceFractional": "57/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "maxbet.ro": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "16207753",
+        "fixturePath": "https://superbet.com/offer-event/e-16207753",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "b10a036b-6467-5a68-a0f5-37ec026c4570",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "ca2ac5d7-2f4d-5b4a-b0e8-d721831bf662",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "61071496-ad7e-5254-a3fe-5293a9df59bd",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.44,
+                    "priceAmerican": "-227",
+                    "priceFractional": "11/25",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "1811df54-633b-5d4c-bf13-781faf531d6f",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "27682c30-6de6-59c0-8edc-ed06d39be5ea",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "12863693-9c88-524f-8d10-c18e8595df9a",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "fb6acca4-e11e-5c3c-89c7-c7f0daf7a9e0",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "71c73faf-2575-5c27-9609-a27b24bfbb39",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "d8fb7114-c138-5ae6-a362-5841f7b7fd5b",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "b809518f-12bf-543f-96ba-c36bebd69965",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "c4bdd9a1-13dc-525e-8242-dd9b3653c511",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "89a7b7dc-b1f8-5d1e-af15-24975fab80dc",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "napoleonsports.be": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "16207753",
+        "fixturePath": "https://www.napoleonsports.be/offer-event/e-16207753",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "ae35a8fa-bee4-565e-9310-d73d1c68a118",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "fd2bb194-b83f-5209-9330-9aa1a6b5c681",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.880Z",
+                    "changedAt": "2026-12-02T07:54:11.062Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "3dfc7201-3516-5a64-bda5-88c483156576",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.880Z",
+                    "changedAt": "2026-12-02T07:54:11.062Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.44,
+                    "priceAmerican": "-227",
+                    "priceFractional": "11/25",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "7191e472-e726-56aa-9716-d6662f97e806",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "02a40ce4-d509-5e6e-b291-ac7638c6a9e4",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.880Z",
+                    "changedAt": "2026-12-02T07:54:11.062Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.25,
+                    "priceAmerican": "125",
+                    "priceFractional": "5/4",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "7665e098-46c8-557b-8893-da9481b9060d",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.880Z",
+                    "changedAt": "2026-12-02T07:54:11.062Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.55,
+                    "priceAmerican": "-182",
+                    "priceFractional": "11/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "f73310b7-08ac-502b-818e-f1a2a977d4a1",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "fd36310a-0688-5a45-8f03-954a4e289376",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.416Z",
+                    "changedAt": "2026-12-02T06:06:27.767Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.25,
+                    "priceAmerican": "125",
+                    "priceFractional": "5/4",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "11ef206d-88e2-5775-aca9-3297db57e1e5",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.416Z",
+                    "changedAt": "2026-12-02T06:06:27.767Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.55,
+                    "priceAmerican": "-182",
+                    "priceFractional": "11/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "c111e667-543c-5853-a43b-2172f507d8a9",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "9faa2b01-f1b9-5acf-98f7-16e88d19aae3",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.416Z",
+                    "changedAt": "2026-12-02T06:06:27.767Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.25,
+                    "priceAmerican": "125",
+                    "priceFractional": "5/4",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "d11d8c2e-2d4b-51f8-b978-97234f6f4d37",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.416Z",
+                    "changedAt": "2026-12-02T06:06:27.767Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.55,
+                    "priceAmerican": "-182",
+                    "priceFractional": "11/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "netbet": {
+        "bookmakerIsActive": false,
+        "bookmakerFixtureId": "1-31763572",
+        "fixturePath": "https://sport.netbet.com/football/e/e-vs-e-1-31763572",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "2591170782",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:22:32.855Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.62,
+                    "priceAmerican": "162",
+                    "priceFractional": "81/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:22:32.855Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.43,
+                    "priceAmerican": "-233",
+                    "priceFractional": "43/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "netbet.co.uk": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "1-31763572",
+        "fixturePath": "https://sport.netbet.co.uk/football/e/e-vs-e-1-31763572",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "2591170782",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:48:58.499Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.62,
+                    "priceAmerican": "162",
+                    "priceFractional": "81/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-02T06:48:58.499Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.43,
+                    "priceAmerican": "-233",
+                    "priceFractional": "43/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "partycasino": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "5:1437475",
+        "fixturePath": "https://sports.partycasino.com/en/sports/events/5:1437475",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "80212526",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partycasino.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446218&type=Single",
+                    "bookmakerOutcomeId": "191446218",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.805Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.8,
+                    "priceAmerican": "180",
+                    "priceFractional": "9/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partycasino.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446219&type=Single",
+                    "bookmakerOutcomeId": "191446219",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.805Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.39,
+                    "priceAmerican": "-256",
+                    "priceFractional": "39/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "80212529",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partycasino.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446224&type=Single",
+                    "bookmakerOutcomeId": "191446224",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.573Z",
+                    "changedAt": "2026-12-02T07:19:06.685Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.45,
+                    "priceAmerican": "145",
+                    "priceFractional": "29/20",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partycasino.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446225&type=Single",
+                    "bookmakerOutcomeId": "191446225",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.805Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.5,
+                    "priceAmerican": "-200",
+                    "priceFractional": "1/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "80212520",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partycasino.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446206&type=Single",
+                    "bookmakerOutcomeId": "191446206",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.572Z",
+                    "changedAt": "2026-12-02T07:19:06.685Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partycasino.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446207&type=Single",
+                    "bookmakerOutcomeId": "191446207",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.805Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.49,
+                    "priceAmerican": "-204",
+                    "priceFractional": "49/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "80212524",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partycasino.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446214&type=Single",
+                    "bookmakerOutcomeId": "191446214",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.805Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.37,
+                    "priceAmerican": "137",
+                    "priceFractional": "137/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partycasino.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446215&type=Single",
+                    "bookmakerOutcomeId": "191446215",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.805Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.52,
+                    "priceAmerican": "-192",
+                    "priceFractional": "13/25",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "partypoker": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "5:1437475",
+        "fixturePath": "https://sports.partypoker.com/en/sports/events/5:1437475",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "80212526",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partypoker.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446218&type=Single",
+                    "bookmakerOutcomeId": "191446218",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.692Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.8,
+                    "priceAmerican": "180",
+                    "priceFractional": "9/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partypoker.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446219&type=Single",
+                    "bookmakerOutcomeId": "191446219",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.692Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.39,
+                    "priceAmerican": "-256",
+                    "priceFractional": "39/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "80212529",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partypoker.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446224&type=Single",
+                    "bookmakerOutcomeId": "191446224",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.573Z",
+                    "changedAt": "2026-12-02T07:19:06.873Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.45,
+                    "priceAmerican": "145",
+                    "priceFractional": "29/20",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partypoker.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446225&type=Single",
+                    "bookmakerOutcomeId": "191446225",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.692Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.5,
+                    "priceAmerican": "-200",
+                    "priceFractional": "1/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "80212520",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partypoker.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446206&type=Single",
+                    "bookmakerOutcomeId": "191446206",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.572Z",
+                    "changedAt": "2026-12-02T07:19:06.873Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partypoker.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446207&type=Single",
+                    "bookmakerOutcomeId": "191446207",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.692Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.49,
+                    "priceAmerican": "-204",
+                    "priceFractional": "49/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "80212524",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partypoker.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446214&type=Single",
+                    "bookmakerOutcomeId": "191446214",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.692Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.37,
+                    "priceAmerican": "137",
+                    "priceFractional": "137/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.partypoker.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446215&type=Single",
+                    "bookmakerOutcomeId": "191446215",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.586Z",
+                    "changedAt": "2026-12-02T07:19:10.692Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.52,
+                    "priceAmerican": "-192",
+                    "priceFractional": "13/25",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "polymarket": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "1492314",
+        "fixturePath": "https://polymarket.com/event/dota2-oldblo-legend1-2026-12-02",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "7519273",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "52657248314478386908902286105294372546530007008506958495686601763484506662466",
+                    "bookmakerChangedAt": "2026-12-02T08:07:27.981Z",
+                    "changedAt": "2026-12-02T08:07:28.020Z",
+                    "limit": 8.7,
+                    "playerName": null,
+                    "price": 3.448,
+                    "priceAmerican": "245",
+                    "priceFractional": "235/96",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.29,
+                          "limit": 8.7,
+                          "price": 3.448,
+                          "size": 30
+                        },
+                        {
+                          "cents": 0.3,
+                          "limit": 10.5,
+                          "price": 3.333,
+                          "size": 35
+                        },
+                        {
+                          "cents": 0.31,
+                          "limit": 22.32,
+                          "price": 3.226,
+                          "size": 72
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "66546030790761732891646121476543994134519624665382982848539520993114532198915",
+                      "lay": [
+                        {
+                          "cents": 0.73,
+                          "limit": 34.76,
+                          "price": 1.37,
+                          "size": 47.62
+                        },
+                        {
+                          "cents": 0.74,
+                          "limit": 36.43,
+                          "price": 1.351,
+                          "size": 49.23
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 45,
+                          "price": 1.333,
+                          "size": 60
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "66546030790761732891646121476543994134519624665382982848539520993114532198915",
+                    "bookmakerChangedAt": "2026-12-02T08:07:27.981Z",
+                    "changedAt": "2026-12-02T08:07:28.020Z",
+                    "limit": 34.76,
+                    "playerName": null,
+                    "price": 1.37,
+                    "priceAmerican": "-270",
+                    "priceFractional": "37/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.73,
+                          "limit": 34.76,
+                          "price": 1.37,
+                          "size": 47.62
+                        },
+                        {
+                          "cents": 0.74,
+                          "limit": 36.43,
+                          "price": 1.351,
+                          "size": 49.23
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 45,
+                          "price": 1.333,
+                          "size": 60
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "52657248314478386908902286105294372546530007008506958495686601763484506662466",
+                      "lay": [
+                        {
+                          "cents": 0.29,
+                          "limit": 8.7,
+                          "price": 3.448,
+                          "size": 30
+                        },
+                        {
+                          "cents": 0.3,
+                          "limit": 10.5,
+                          "price": 3.333,
+                          "size": 35
+                        },
+                        {
+                          "cents": 0.31,
+                          "limit": 22.32,
+                          "price": 3.226,
+                          "size": 72
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "163": {
+            "bookmakerMarketId": "7519274",
+            "marketActive": true,
+            "outcomes": {
+              "163": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "110472236168889997143220534920533457697147519781308544932668235492887970684688",
+                    "bookmakerChangedAt": "2026-12-02T06:53:31.813Z",
+                    "changedAt": "2026-12-02T06:53:31.869Z",
+                    "limit": 118.8,
+                    "playerName": null,
+                    "price": 1.01,
+                    "priceAmerican": "-10000",
+                    "priceFractional": "1/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.99,
+                          "limit": 118.8,
+                          "price": 1.01,
+                          "size": 120
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "59169563788161814710489095940358156923114644921097921162652528536046392161684",
+                      "lay": [
+                        {
+                          "cents": 0.99,
+                          "limit": 118.8,
+                          "price": 1.01,
+                          "size": 120
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "164": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "59169563788161814710489095940358156923114644921097921162652528536046392161684",
+                    "bookmakerChangedAt": "2026-12-02T06:53:31.813Z",
+                    "changedAt": "2026-12-02T06:53:31.869Z",
+                    "limit": 118.8,
+                    "playerName": null,
+                    "price": 1.01,
+                    "priceAmerican": "-10000",
+                    "priceFractional": "1/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.99,
+                          "limit": 118.8,
+                          "price": 1.01,
+                          "size": 120
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "110472236168889997143220534920533457697147519781308544932668235492887970684688",
+                      "lay": [
+                        {
+                          "cents": 0.99,
+                          "limit": 118.8,
+                          "price": 1.01,
+                          "size": 120
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "7519271",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "93993834672873193139686399667182295197855946724507437049316968772699192600746",
+                    "bookmakerChangedAt": "2026-12-02T07:59:07.053Z",
+                    "changedAt": "2026-12-02T07:59:07.085Z",
+                    "limit": 2.4,
+                    "playerName": null,
+                    "price": 2.083,
+                    "priceAmerican": "108",
+                    "priceFractional": "13/12",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.48,
+                          "limit": 2.4,
+                          "price": 2.083,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.49,
+                          "limit": 3.84,
+                          "price": 2.041,
+                          "size": 7.84
+                        },
+                        {
+                          "cents": 0.5,
+                          "limit": 14.6,
+                          "price": 2,
+                          "size": 29.2
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "78745007877489171977254262457582128439279451138415515373124012151335949947608",
+                      "lay": [
+                        {
+                          "cents": 0.7,
+                          "limit": 3.5,
+                          "price": 1.429,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.71,
+                          "limit": 9.79,
+                          "price": 1.408,
+                          "size": 13.79
+                        },
+                        {
+                          "cents": 0.73,
+                          "limit": 15.91,
+                          "price": 1.37,
+                          "size": 21.8
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "78745007877489171977254262457582128439279451138415515373124012151335949947608",
+                    "bookmakerChangedAt": "2026-12-02T07:59:07.053Z",
+                    "changedAt": "2026-12-02T07:59:07.085Z",
+                    "limit": 3.5,
+                    "playerName": null,
+                    "price": 1.429,
+                    "priceAmerican": "-233",
+                    "priceFractional": "3/7",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.7,
+                          "limit": 3.5,
+                          "price": 1.429,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.71,
+                          "limit": 9.79,
+                          "price": 1.408,
+                          "size": 13.79
+                        },
+                        {
+                          "cents": 0.73,
+                          "limit": 15.91,
+                          "price": 1.37,
+                          "size": 21.8
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "93993834672873193139686399667182295197855946724507437049316968772699192600746",
+                      "lay": [
+                        {
+                          "cents": 0.48,
+                          "limit": 2.4,
+                          "price": 2.083,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.49,
+                          "limit": 3.84,
+                          "price": 2.041,
+                          "size": 7.84
+                        },
+                        {
+                          "cents": 0.5,
+                          "limit": 14.6,
+                          "price": 2,
+                          "size": 29.2
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "7519272",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "59577723175721170554702566899606396814069746984549133037028680063873057476112",
+                    "bookmakerChangedAt": "2026-12-02T07:58:02.104Z",
+                    "changedAt": "2026-12-02T07:58:02.137Z",
+                    "limit": 2.4,
+                    "playerName": null,
+                    "price": 2.083,
+                    "priceAmerican": "108",
+                    "priceFractional": "13/12",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.48,
+                          "limit": 2.4,
+                          "price": 2.083,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.49,
+                          "limit": 3.84,
+                          "price": 2.041,
+                          "size": 7.84
+                        },
+                        {
+                          "cents": 0.5,
+                          "limit": 14.6,
+                          "price": 2,
+                          "size": 29.2
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "96394102361006859702227094237031730259743614928501667929672839281135936813852",
+                      "lay": [
+                        {
+                          "cents": 0.7,
+                          "limit": 3.5,
+                          "price": 1.429,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.71,
+                          "limit": 9.79,
+                          "price": 1.408,
+                          "size": 13.79
+                        },
+                        {
+                          "cents": 0.73,
+                          "limit": 15.91,
+                          "price": 1.37,
+                          "size": 21.8
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "96394102361006859702227094237031730259743614928501667929672839281135936813852",
+                    "bookmakerChangedAt": "2026-12-02T07:58:02.104Z",
+                    "changedAt": "2026-12-02T07:58:02.137Z",
+                    "limit": 3.5,
+                    "playerName": null,
+                    "price": 1.429,
+                    "priceAmerican": "-233",
+                    "priceFractional": "3/7",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.7,
+                          "limit": 3.5,
+                          "price": 1.429,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.71,
+                          "limit": 9.79,
+                          "price": 1.408,
+                          "size": 13.79
+                        },
+                        {
+                          "cents": 0.73,
+                          "limit": 15.91,
+                          "price": 1.37,
+                          "size": 21.8
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "59577723175721170554702566899606396814069746984549133037028680063873057476112",
+                      "lay": [
+                        {
+                          "cents": 0.48,
+                          "limit": 2.4,
+                          "price": 2.083,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.49,
+                          "limit": 3.84,
+                          "price": 2.041,
+                          "size": 7.84
+                        },
+                        {
+                          "cents": 0.5,
+                          "limit": 14.6,
+                          "price": 2,
+                          "size": 29.2
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "polymarket.us": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "337335",
+        "fixturePath": "https://polymarket.us/sports/dota-2/dota2-obl-lge-2026-12-02",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "3133964",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6267244",
+                    "bookmakerChangedAt": "2026-12-02T08:06:21.373Z",
+                    "changedAt": "2026-12-02T08:06:21.516Z",
+                    "limit": 20.1,
+                    "playerName": null,
+                    "price": 3.571,
+                    "priceAmerican": "257",
+                    "priceFractional": "18/7",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.28,
+                          "limit": 20.1,
+                          "price": 3.5714,
+                          "size": 71.8
+                        },
+                        {
+                          "cents": 0.29,
+                          "limit": 0.28,
+                          "price": 3.4483,
+                          "size": 0.98
+                        },
+                        {
+                          "cents": 0.3,
+                          "limit": 85.76,
+                          "price": 3.3333,
+                          "size": 285.88
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6267245",
+                      "lay": [
+                        {
+                          "cents": 0.73,
+                          "limit": 577.13,
+                          "price": 1.3699,
+                          "size": 790.59
+                        },
+                        {
+                          "cents": 0.74,
+                          "limit": 14.8,
+                          "price": 1.3514,
+                          "size": 20
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 101.25,
+                          "price": 1.3333,
+                          "size": 135
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6267245",
+                    "bookmakerChangedAt": "2026-12-02T08:06:21.373Z",
+                    "changedAt": "2026-12-02T08:06:21.516Z",
+                    "limit": 577.13,
+                    "playerName": null,
+                    "price": 1.37,
+                    "priceAmerican": "-270",
+                    "priceFractional": "37/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.73,
+                          "limit": 577.13,
+                          "price": 1.3699,
+                          "size": 790.59
+                        },
+                        {
+                          "cents": 0.74,
+                          "limit": 14.8,
+                          "price": 1.3514,
+                          "size": 20
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 101.25,
+                          "price": 1.3333,
+                          "size": 135
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6267244",
+                      "lay": [
+                        {
+                          "cents": 0.28,
+                          "limit": 20.1,
+                          "price": 3.5714,
+                          "size": 71.8
+                        },
+                        {
+                          "cents": 0.29,
+                          "limit": 0.28,
+                          "price": 3.4483,
+                          "size": 0.98
+                        },
+                        {
+                          "cents": 0.3,
+                          "limit": 85.76,
+                          "price": 3.3333,
+                          "size": 285.88
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "sportingbet": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "5:1437475",
+        "fixturePath": "https://sports.sportingbet.com/en/sports/events/5:1437475",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "80212526",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportingbet.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446218&type=Single",
+                    "bookmakerOutcomeId": "191446218",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.764Z",
+                    "changedAt": "2026-12-02T07:19:11.142Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.8,
+                    "priceAmerican": "180",
+                    "priceFractional": "9/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportingbet.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446219&type=Single",
+                    "bookmakerOutcomeId": "191446219",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.764Z",
+                    "changedAt": "2026-12-02T07:19:11.142Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.39,
+                    "priceAmerican": "-256",
+                    "priceFractional": "39/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "80212529",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportingbet.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446224&type=Single",
+                    "bookmakerOutcomeId": "191446224",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.747Z",
+                    "changedAt": "2026-12-02T07:19:07.020Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.45,
+                    "priceAmerican": "145",
+                    "priceFractional": "29/20",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportingbet.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446225&type=Single",
+                    "bookmakerOutcomeId": "191446225",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.765Z",
+                    "changedAt": "2026-12-02T07:19:11.142Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.5,
+                    "priceAmerican": "-200",
+                    "priceFractional": "1/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "80212520",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportingbet.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446206&type=Single",
+                    "bookmakerOutcomeId": "191446206",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.747Z",
+                    "changedAt": "2026-12-02T07:19:07.020Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportingbet.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446207&type=Single",
+                    "bookmakerOutcomeId": "191446207",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.765Z",
+                    "changedAt": "2026-12-02T07:19:11.142Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.49,
+                    "priceAmerican": "-204",
+                    "priceFractional": "49/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "80212524",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportingbet.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446214&type=Single",
+                    "bookmakerOutcomeId": "191446214",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.765Z",
+                    "changedAt": "2026-12-02T07:19:11.142Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.37,
+                    "priceAmerican": "137",
+                    "priceFractional": "137/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportingbet.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446215&type=Single",
+                    "bookmakerOutcomeId": "191446215",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.765Z",
+                    "changedAt": "2026-12-02T07:19:11.142Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.52,
+                    "priceAmerican": "-192",
+                    "priceFractional": "13/25",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "sportsinteraction": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "5:1437475",
+        "fixturePath": "https://sports.sportsinteraction.com/en/sports/events/5:1437475",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "80212526",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportsinteraction.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446218&type=Single",
+                    "bookmakerOutcomeId": "191446218",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.764Z",
+                    "changedAt": "2026-12-02T07:19:10.892Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.8,
+                    "priceAmerican": "180",
+                    "priceFractional": "9/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportsinteraction.com/en/sports/events/5:1437475?options=5:1437475-80212526-191446219&type=Single",
+                    "bookmakerOutcomeId": "191446219",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.764Z",
+                    "changedAt": "2026-12-02T07:19:10.892Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.39,
+                    "priceAmerican": "-256",
+                    "priceFractional": "39/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "80212529",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportsinteraction.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446224&type=Single",
+                    "bookmakerOutcomeId": "191446224",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.751Z",
+                    "changedAt": "2026-12-02T07:19:06.866Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.45,
+                    "priceAmerican": "145",
+                    "priceFractional": "29/20",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportsinteraction.com/en/sports/events/5:1437475?options=5:1437475-80212529-191446225&type=Single",
+                    "bookmakerOutcomeId": "191446225",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.764Z",
+                    "changedAt": "2026-12-02T07:19:10.892Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.5,
+                    "priceAmerican": "-200",
+                    "priceFractional": "1/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "80212520",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportsinteraction.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446206&type=Single",
+                    "bookmakerOutcomeId": "191446206",
+                    "bookmakerChangedAt": "2026-12-02T07:19:06.751Z",
+                    "changedAt": "2026-12-02T07:19:06.866Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportsinteraction.com/en/sports/events/5:1437475?options=5:1437475-80212520-191446207&type=Single",
+                    "bookmakerOutcomeId": "191446207",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.764Z",
+                    "changedAt": "2026-12-02T07:19:10.892Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.49,
+                    "priceAmerican": "-204",
+                    "priceFractional": "49/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "80212524",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportsinteraction.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446214&type=Single",
+                    "bookmakerOutcomeId": "191446214",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.764Z",
+                    "changedAt": "2026-12-02T07:19:10.892Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.37,
+                    "priceAmerican": "137",
+                    "priceFractional": "137/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sports.sportsinteraction.com/en/sports/events/5:1437475?options=5:1437475-80212524-191446215&type=Single",
+                    "bookmakerOutcomeId": "191446215",
+                    "bookmakerChangedAt": "2026-12-02T07:19:10.764Z",
+                    "changedAt": "2026-12-02T07:19:10.892Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.52,
+                    "priceAmerican": "-192",
+                    "priceFractional": "13/25",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "superbet": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "16207753",
+        "fixturePath": "https://superbet.com/offer-event/e-16207753",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "b10a036b-6467-5a68-a0f5-37ec026c4570",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "ca2ac5d7-2f4d-5b4a-b0e8-d721831bf662",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "61071496-ad7e-5254-a3fe-5293a9df59bd",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.44,
+                    "priceAmerican": "-227",
+                    "priceFractional": "11/25",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "1811df54-633b-5d4c-bf13-781faf531d6f",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "27682c30-6de6-59c0-8edc-ed06d39be5ea",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "12863693-9c88-524f-8d10-c18e8595df9a",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "fb6acca4-e11e-5c3c-89c7-c7f0daf7a9e0",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "71c73faf-2575-5c27-9609-a27b24bfbb39",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "d8fb7114-c138-5ae6-a362-5841f7b7fd5b",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "b809518f-12bf-543f-96ba-c36bebd69965",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "c4bdd9a1-13dc-525e-8242-dd9b3653c511",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "89a7b7dc-b1f8-5d1e-af15-24975fab80dc",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "superbet.pl": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "16207753",
+        "fixturePath": "https://superbet.pl/offer-event/e-16207753",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "f1ba5195-a2a0-5eca-84b6-423924898c34",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "06c0fb93-3f22-58f1-a67a-19a3c98fa6ce",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:09.931Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "e8d21b50-6e4d-59dc-9ae9-bb0fe089cf24",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:09.931Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.44,
+                    "priceAmerican": "-227",
+                    "priceFractional": "11/25",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "482b6ab8-4ba9-5b28-b2b3-38c835b31b61",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "1d6032ad-29c6-58a6-9ac1-16df8186561f",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:09.931Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "56fc22f8-550d-55e2-acef-71fa80a1ca9a",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:09.931Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "f3d2e204-3332-5ae1-a6ab-f2adb4ea9cef",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "ef5ea84a-1651-5a7f-8454-2e8154606a4a",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.407Z",
+                    "changedAt": "2026-12-02T06:04:50.319Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "fe5b2b70-c3dc-5ceb-a5cf-92e252094a02",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.407Z",
+                    "changedAt": "2026-12-02T06:04:50.319Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "b6c7331f-b93f-5ea0-9705-dacdac7f9a9c",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "2d5aff82-5fe5-5211-8409-5acbc5e6b5b3",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.407Z",
+                    "changedAt": "2026-12-02T06:04:50.319Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "917a81cb-dc07-5880-aa21-235fc61e841b",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.407Z",
+                    "changedAt": "2026-12-02T06:04:50.319Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "superbet.ro": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "16207753",
+        "fixturePath": "https://superbet.com/offer-event/e-16207753",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "b10a036b-6467-5a68-a0f5-37ec026c4570",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "ca2ac5d7-2f4d-5b4a-b0e8-d721831bf662",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "61071496-ad7e-5254-a3fe-5293a9df59bd",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.44,
+                    "priceAmerican": "-227",
+                    "priceFractional": "11/25",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "1811df54-633b-5d4c-bf13-781faf531d6f",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "27682c30-6de6-59c0-8edc-ed06d39be5ea",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "12863693-9c88-524f-8d10-c18e8595df9a",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.875Z",
+                    "changedAt": "2026-12-02T07:54:11.047Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "fb6acca4-e11e-5c3c-89c7-c7f0daf7a9e0",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "71c73faf-2575-5c27-9609-a27b24bfbb39",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "d8fb7114-c138-5ae6-a362-5841f7b7fd5b",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "b809518f-12bf-543f-96ba-c36bebd69965",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "c4bdd9a1-13dc-525e-8242-dd9b3653c511",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.22,
+                    "priceAmerican": "122",
+                    "priceFractional": "61/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "89a7b7dc-b1f8-5d1e-af15-24975fab80dc",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.412Z",
+                    "changedAt": "2026-12-02T06:05:12.178Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.54,
+                    "priceAmerican": "-185",
+                    "priceFractional": "27/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "superbet.rs": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "16207753",
+        "fixturePath": "https://superbet.rs/offer-event/e-16207753",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "96829103-f7ba-59ab-ad06-0143611f966e",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "9596d6e3-48e4-5b58-8f1c-edbb0fc963f6",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.876Z",
+                    "changedAt": "2026-12-02T07:54:12.982Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.5,
+                    "priceAmerican": "150",
+                    "priceFractional": "3/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "9f264e43-3aef-53fb-856b-2f1c95dd2537",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.876Z",
+                    "changedAt": "2026-12-02T07:54:12.982Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.44,
+                    "priceAmerican": "-227",
+                    "priceFractional": "11/25",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "2961ee2a-a519-58ea-8282-4ccbff7c1609",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "d77f551d-b8eb-589b-88fa-cfbe978c7447",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.876Z",
+                    "changedAt": "2026-12-02T07:54:12.982Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.25,
+                    "priceAmerican": "125",
+                    "priceFractional": "5/4",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "f41b1ae8-73d2-5458-b607-592fb1fd9c1c",
+                    "bookmakerChangedAt": "2026-12-02T07:54:09.876Z",
+                    "changedAt": "2026-12-02T07:54:12.982Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.55,
+                    "priceAmerican": "-182",
+                    "priceFractional": "11/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "13f1136f-08e8-5c18-b4b7-343191997e82",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "a36295cf-4cc9-5b50-a79e-8405af1c7b31",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.413Z",
+                    "changedAt": "2026-12-02T06:06:30.887Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.25,
+                    "priceAmerican": "125",
+                    "priceFractional": "5/4",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "3ff88125-e125-549e-bdff-07f7a602fefa",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.413Z",
+                    "changedAt": "2026-12-02T06:06:30.887Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.55,
+                    "priceAmerican": "-182",
+                    "priceFractional": "11/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1651": {
+            "bookmakerMarketId": "3b74ba4a-7953-546e-9385-231ce08fea90",
+            "marketActive": true,
+            "outcomes": {
+              "1651": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "d4e529b7-4c9e-5e1d-9e9f-573c4118e030",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.413Z",
+                    "changedAt": "2026-12-02T06:06:30.887Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.25,
+                    "priceAmerican": "125",
+                    "priceFractional": "5/4",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1652": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "0ddb38b4-de63-56f8-9208-b8d9cd0d1512",
+                    "bookmakerChangedAt": "2026-12-02T05:56:11.413Z",
+                    "changedAt": "2026-12-02T06:06:30.887Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.55,
+                    "priceAmerican": "-182",
+                    "priceFractional": "11/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

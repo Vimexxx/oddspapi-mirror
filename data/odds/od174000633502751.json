@@ -1,0 +1,552 @@
+{
+  "ok": true,
+  "fixtureId": "od174000633502751",
+  "data": {
+    "fixtureId": "od174000633502751",
+    "participant1Id": 441700025114,
+    "participant2Id": 441700024412,
+    "sportId": 17,
+    "tournamentId": 400063,
+    "seasonId": 4400015819,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-03T14:00:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T21:45:10.256Z",
+    "externalProviders": {
+      "betradarId": null,
+      "mollybetId": null,
+      "opticoddsId": "2026120375866348",
+      "lsportsId": null,
+      "txoddsId": null,
+      "sofascoreId": 17674988,
+      "betgeniusId": null,
+      "flashscoreId": null,
+      "pinnacleId": null,
+      "oddinId": 3502751
+    },
+    "statusName": "Pre-Game",
+    "participant1Name": "Nice Try",
+    "participant2Name": "mellren",
+    "sportName": "ESport Counter-Strike",
+    "tournamentSlug": "counter-strike-2-esl-challenger-league-season-52-europe-cup",
+    "categorySlug": "counter-strike-2",
+    "categoryName": "Counter-Strike 2",
+    "tournamentName": "ESL Challenger League Season 52: Europe - Cup",
+    "bookmakerOdds": {
+      "kalshi": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "KXCS2GAME-26DEC030900MELNIC",
+        "fixturePath": "https://kalshi.com/markets/kxcs2game/e#kxcs2game-26dec030900melnic",
+        "suspended": false,
+        "markets": {
+          "171": {
+            "bookmakerMarketId": "KXCS2GAME-26DEC030900MELNIC",
+            "marketActive": true,
+            "outcomes": {
+              "171": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2game-26dec030900melnic?marketTicker=kxcs2game-26dec030900melnic-nic",
+                    "bookmakerOutcomeId": "KXCS2GAME-26DEC030900MELNIC-NIC:yes",
+                    "bookmakerChangedAt": "2026-12-02T08:04:22.964Z",
+                    "changedAt": "2026-12-02T08:04:23.034Z",
+                    "limit": 0.59,
+                    "playerName": null,
+                    "price": 1.695,
+                    "priceAmerican": "-144",
+                    "priceFractional": "41/59",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.59,
+                          "limit": 0.59,
+                          "price": 1.695,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.6,
+                          "limit": 22.8,
+                          "price": 1.667,
+                          "size": 38
+                        },
+                        {
+                          "cents": 0.67,
+                          "limit": 0.67,
+                          "price": 1.493,
+                          "size": 1
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2GAME-26DEC030900MELNIC-NIC:no",
+                      "lay": [
+                        {
+                          "cents": 0.57,
+                          "limit": 0.57,
+                          "price": 1.754,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.58,
+                          "limit": 22.04,
+                          "price": 1.724,
+                          "size": 38
+                        },
+                        {
+                          "cents": 0.66,
+                          "limit": 0.66,
+                          "price": 1.515,
+                          "size": 1
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "172": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2game-26dec030900melnic?marketTicker=kxcs2game-26dec030900melnic-mel",
+                    "bookmakerOutcomeId": "KXCS2GAME-26DEC030900MELNIC-MEL:yes",
+                    "bookmakerChangedAt": "2026-12-02T08:04:28.642Z",
+                    "changedAt": "2026-12-02T08:04:28.734Z",
+                    "limit": 0.57,
+                    "playerName": null,
+                    "price": 1.754,
+                    "priceAmerican": "-133",
+                    "priceFractional": "46/61",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.57,
+                          "limit": 0.57,
+                          "price": 1.754,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.58,
+                          "limit": 22.04,
+                          "price": 1.724,
+                          "size": 38
+                        },
+                        {
+                          "cents": 0.65,
+                          "limit": 0.65,
+                          "price": 1.538,
+                          "size": 1
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2GAME-26DEC030900MELNIC-MEL:no",
+                      "lay": [
+                        {
+                          "cents": 0.59,
+                          "limit": 0.59,
+                          "price": 1.695,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.6,
+                          "limit": 22.8,
+                          "price": 1.667,
+                          "size": 38
+                        },
+                        {
+                          "cents": 0.68,
+                          "limit": 0.68,
+                          "price": 1.471,
+                          "size": 1
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "173": {
+            "bookmakerMarketId": "KXCS2TOTALMAPS-26DEC030900MELNIC",
+            "marketActive": true,
+            "outcomes": {
+              "173": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2totalmaps-26dec030900melnic?marketTicker=kxcs2totalmaps-26dec030900melnic-3",
+                    "bookmakerOutcomeId": "KXCS2TOTALMAPS-26DEC030900MELNIC-3:yes",
+                    "bookmakerChangedAt": "2026-12-02T07:07:05.575Z",
+                    "changedAt": "2026-12-02T07:07:05.633Z",
+                    "limit": 0.58,
+                    "playerName": null,
+                    "price": 1.724,
+                    "priceAmerican": "-138",
+                    "priceFractional": "21/29",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.58,
+                          "limit": 0.58,
+                          "price": 1.724,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.59,
+                          "limit": 11.21,
+                          "price": 1.695,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.97,
+                          "limit": 2.94,
+                          "price": 1.031,
+                          "size": 3.03
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2TOTALMAPS-26DEC030900MELNIC-3:no",
+                      "lay": [
+                        {
+                          "cents": 0.59,
+                          "limit": 11.21,
+                          "price": 1.695,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.9,
+                          "limit": 319.5,
+                          "price": 1.111,
+                          "size": 355
+                        },
+                        {
+                          "cents": 0.91,
+                          "limit": 364.91,
+                          "price": 1.099,
+                          "size": 401
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "174": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2totalmaps-26dec030900melnic?marketTicker=kxcs2totalmaps-26dec030900melnic-3",
+                    "bookmakerOutcomeId": "KXCS2TOTALMAPS-26DEC030900MELNIC-3:no",
+                    "bookmakerChangedAt": "2026-12-02T07:07:05.575Z",
+                    "changedAt": "2026-12-02T07:07:05.633Z",
+                    "limit": 11.21,
+                    "playerName": null,
+                    "price": 1.695,
+                    "priceAmerican": "-144",
+                    "priceFractional": "41/59",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.59,
+                          "limit": 11.21,
+                          "price": 1.695,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.9,
+                          "limit": 319.5,
+                          "price": 1.111,
+                          "size": 355
+                        },
+                        {
+                          "cents": 0.91,
+                          "limit": 364.91,
+                          "price": 1.099,
+                          "size": 401
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2TOTALMAPS-26DEC030900MELNIC-3:yes",
+                      "lay": [
+                        {
+                          "cents": 0.58,
+                          "limit": 0.58,
+                          "price": 1.724,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.59,
+                          "limit": 11.21,
+                          "price": 1.695,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.97,
+                          "limit": 2.94,
+                          "price": 1.031,
+                          "size": 3.03
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1747": {
+            "bookmakerMarketId": "KXCS2MAP-26DEC030900MELNIC-1",
+            "marketActive": true,
+            "outcomes": {
+              "1747": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-26dec030900melnic-1?marketTicker=kxcs2map-26dec030900melnic-1-nic",
+                    "bookmakerOutcomeId": "KXCS2MAP-26DEC030900MELNIC-1-NIC:yes",
+                    "bookmakerChangedAt": "2026-12-02T07:28:12.271Z",
+                    "changedAt": "2026-12-02T07:28:12.355Z",
+                    "limit": 10.64,
+                    "playerName": null,
+                    "price": 1.786,
+                    "priceAmerican": "-127",
+                    "priceFractional": "11/14",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.56,
+                          "limit": 10.64,
+                          "price": 1.786,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 9,
+                          "price": 1.333,
+                          "size": 12
+                        },
+                        {
+                          "cents": 0.76,
+                          "limit": 20.52,
+                          "price": 1.316,
+                          "size": 27
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2MAP-26DEC030900MELNIC-1-NIC:no",
+                      "lay": [
+                        {
+                          "cents": 0.62,
+                          "limit": 11.78,
+                          "price": 1.613,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.68,
+                          "limit": 0.68,
+                          "price": 1.471,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.73,
+                          "limit": 7.3,
+                          "price": 1.37,
+                          "size": 10
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1748": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-26dec030900melnic-1?marketTicker=kxcs2map-26dec030900melnic-1-mel",
+                    "bookmakerOutcomeId": "KXCS2MAP-26DEC030900MELNIC-1-MEL:yes",
+                    "bookmakerChangedAt": "2026-12-02T07:41:22.235Z",
+                    "changedAt": "2026-12-02T07:41:22.306Z",
+                    "limit": 0.61,
+                    "playerName": null,
+                    "price": 1.639,
+                    "priceAmerican": "-156",
+                    "priceFractional": "23/36",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.61,
+                          "limit": 0.61,
+                          "price": 1.639,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.62,
+                          "limit": 11.78,
+                          "price": 1.613,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.78,
+                          "limit": 10.92,
+                          "price": 1.282,
+                          "size": 14
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2MAP-26DEC030900MELNIC-1-MEL:no",
+                      "lay": [
+                        {
+                          "cents": 0.56,
+                          "limit": 10.64,
+                          "price": 1.786,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.62,
+                          "limit": 0.62,
+                          "price": 1.613,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.69,
+                          "limit": 6.9,
+                          "price": 1.449,
+                          "size": 10
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1749": {
+            "bookmakerMarketId": "KXCS2MAP-26DEC030900MELNIC-2",
+            "marketActive": true,
+            "outcomes": {
+              "1749": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-26dec030900melnic-2?marketTicker=kxcs2map-26dec030900melnic-2-nic",
+                    "bookmakerOutcomeId": "KXCS2MAP-26DEC030900MELNIC-2-NIC:yes",
+                    "bookmakerChangedAt": "2026-12-02T07:07:42.704Z",
+                    "changedAt": "2026-12-02T07:07:42.768Z",
+                    "limit": 12.16,
+                    "playerName": null,
+                    "price": 1.562,
+                    "priceAmerican": "-178",
+                    "priceFractional": "50/89",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.64,
+                          "limit": 12.16,
+                          "price": 1.562,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.96,
+                          "limit": 13.44,
+                          "price": 1.042,
+                          "size": 14
+                        },
+                        {
+                          "cents": 0.97,
+                          "limit": 399.64,
+                          "price": 1.031,
+                          "size": 412
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2MAP-26DEC030900MELNIC-2-NIC:no",
+                      "lay": [
+                        {
+                          "cents": 0.54,
+                          "limit": 10.26,
+                          "price": 1.852,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.6,
+                          "limit": 0.6,
+                          "price": 1.667,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.67,
+                          "limit": 6.7,
+                          "price": 1.493,
+                          "size": 10
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1750": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-26dec030900melnic-2?marketTicker=kxcs2map-26dec030900melnic-2-mel",
+                    "bookmakerOutcomeId": "KXCS2MAP-26DEC030900MELNIC-2-MEL:yes",
+                    "bookmakerChangedAt": "2026-12-02T07:43:02.861Z",
+                    "changedAt": "2026-12-02T07:43:02.934Z",
+                    "limit": 0.53,
+                    "playerName": null,
+                    "price": 1.887,
+                    "priceAmerican": "-113",
+                    "priceFractional": "55/62",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.53,
+                          "limit": 0.53,
+                          "price": 1.887,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 10.26,
+                          "price": 1.852,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 10.5,
+                          "price": 1.333,
+                          "size": 14
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2MAP-26DEC030900MELNIC-2-MEL:no",
+                      "lay": [
+                        {
+                          "cents": 0.64,
+                          "limit": 12.16,
+                          "price": 1.562,
+                          "size": 19
+                        },
+                        {
+                          "cents": 0.7,
+                          "limit": 0.7,
+                          "price": 1.429,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.96,
+                          "limit": 13.44,
+                          "price": 1.042,
+                          "size": 14
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
