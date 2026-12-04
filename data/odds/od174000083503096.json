@@ -1,0 +1,2980 @@
+{
+  "ok": true,
+  "fixtureId": "od174000083503096",
+  "data": {
+    "fixtureId": "od174000083503096",
+    "participant1Id": 441700028751,
+    "participant2Id": 441700027694,
+    "sportId": 17,
+    "tournamentId": 400008,
+    "seasonId": 4400015807,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-04T15:00:12.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-04T06:50:12.552Z",
+    "externalProviders": {
+      "betradarId": null,
+      "mollybetId": "2026-12-04,10101836,10108386",
+      "opticoddsId": "202612042C478D5A",
+      "lsportsId": null,
+      "txoddsId": null,
+      "sofascoreId": 17684695,
+      "betgeniusId": null,
+      "flashscoreId": null,
+      "pinnacleId": null,
+      "oddinId": 3503096
+    },
+    "statusName": "Pre-Game",
+    "participant1Name": "ex-Butterfly",
+    "participant2Name": "Lunacy",
+    "sportName": "ESport Counter-Strike",
+    "tournamentSlug": "counter-strike-2-cct-europe-2026-series",
+    "categorySlug": "counter-strike-2",
+    "categoryName": "Counter-Strike 2",
+    "tournamentName": "CCT Europe 2026 Series",
+    "bookmakerOdds": {
+      "fonbet": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "70509784",
+        "fixturePath": "https://fonbet.com/sports/esports/148637/70509784",
+        "suspended": false,
+        "markets": {
+          "171": {
+            "bookmakerMarketId": "171",
+            "marketActive": true,
+            "outcomes": {
+              "171": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:921",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.5,
+                    "priceAmerican": "-200",
+                    "priceFractional": "1/2",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "172": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:923",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.4,
+                    "priceAmerican": "140",
+                    "priceFractional": "7/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "173": {
+            "bookmakerMarketId": "174",
+            "marketActive": true,
+            "outcomes": {
+              "173": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:3274",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.9,
+                    "priceAmerican": "-111",
+                    "priceFractional": "9/10",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "174": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:3275",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.8,
+                    "priceAmerican": "-125",
+                    "priceFractional": "4/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1725": {
+            "bookmakerMarketId": "1726",
+            "marketActive": true,
+            "outcomes": {
+              "1725": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:3262",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.65,
+                    "priceAmerican": "165",
+                    "priceFractional": "33/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1726": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:3263",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.43,
+                    "priceAmerican": "-233",
+                    "priceFractional": "43/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1737": {
+            "bookmakerMarketId": "1737",
+            "marketActive": true,
+            "outcomes": {
+              "1737": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:3265",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.16,
+                    "priceAmerican": "-625",
+                    "priceFractional": "4/25",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1738": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:3266",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 4.5,
+                    "priceAmerican": "350",
+                    "priceFractional": "7/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1747": {
+            "bookmakerMarketId": "1747",
+            "marketActive": true,
+            "outcomes": {
+              "1747": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509785:921",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.62,
+                    "priceAmerican": "-161",
+                    "priceFractional": "31/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1748": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509785:923",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.15,
+                    "priceAmerican": "115",
+                    "priceFractional": "23/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1749": {
+            "bookmakerMarketId": "1749",
+            "marketActive": true,
+            "outcomes": {
+              "1749": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509786:921",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.62,
+                    "priceAmerican": "-161",
+                    "priceFractional": "31/50",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1750": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509786:923",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.15,
+                    "priceAmerican": "115",
+                    "priceFractional": "23/20",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "1757": {
+            "bookmakerMarketId": "1762",
+            "marketActive": true,
+            "outcomes": {
+              "1757": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:943",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 2.65,
+                    "priceAmerican": "165",
+                    "priceFractional": "33/20",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1758": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:944",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 3.15,
+                    "priceAmerican": "215",
+                    "priceFractional": "43/20",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1762": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:945",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 4.5,
+                    "priceAmerican": "350",
+                    "priceFractional": "7/2",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "1763": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:946",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 4.4,
+                    "priceAmerican": "340",
+                    "priceFractional": "17/5",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          },
+          "17177": {
+            "bookmakerMarketId": "17177",
+            "marketActive": true,
+            "outcomes": {
+              "17177": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:930",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.83,
+                    "priceAmerican": "-120",
+                    "priceFractional": "83/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "17178": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "70509784:931",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T07:04:29.865Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.87,
+                    "priceAmerican": "-115",
+                    "priceFractional": "87/100",
+                    "mainLine": false,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "kalshi": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "KXCS2GAME-26DEC041000LTBTF",
+        "fixturePath": "https://kalshi.com/markets/kxcs2game/e#kxcs2game-26dec041000ltbtf",
+        "suspended": false,
+        "markets": {
+          "171": {
+            "bookmakerMarketId": "KXCS2GAME-26DEC041000LTBTF",
+            "marketActive": true,
+            "outcomes": {
+              "171": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2game-26dec041000ltbtf?marketTicker=kxcs2game-26dec041000ltbtf-btf",
+                    "bookmakerOutcomeId": "KXCS2GAME-26DEC041000LTBTF-BTF:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:05:37.060Z",
+                    "changedAt": "2026-12-04T07:05:37.115Z",
+                    "limit": 93.81,
+                    "playerName": null,
+                    "price": 1.695,
+                    "priceAmerican": "-144",
+                    "priceFractional": "41/59",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.59,
+                          "limit": 93.81,
+                          "price": 1.695,
+                          "size": 159
+                        },
+                        {
+                          "cents": 0.6,
+                          "limit": 6,
+                          "price": 1.667,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.61,
+                          "limit": 6.12,
+                          "price": 1.639,
+                          "size": 10.03
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2GAME-26DEC041000LTBTF-BTF:no",
+                      "lay": [
+                        {
+                          "cents": 0.44,
+                          "limit": 0.44,
+                          "price": 2.273,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.45,
+                          "limit": 29.25,
+                          "price": 2.222,
+                          "size": 65
+                        },
+                        {
+                          "cents": 0.49,
+                          "limit": 50.47,
+                          "price": 2.041,
+                          "size": 103
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "172": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2game-26dec041000ltbtf?marketTicker=kxcs2game-26dec041000ltbtf-lt",
+                    "bookmakerOutcomeId": "KXCS2GAME-26DEC041000LTBTF-LT:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:06:41.783Z",
+                    "changedAt": "2026-12-04T07:06:41.846Z",
+                    "limit": 0.44,
+                    "playerName": null,
+                    "price": 2.273,
+                    "priceAmerican": "127",
+                    "priceFractional": "14/11",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.44,
+                          "limit": 0.44,
+                          "price": 2.273,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.45,
+                          "limit": 51.75,
+                          "price": 2.222,
+                          "size": 115
+                        },
+                        {
+                          "cents": 0.48,
+                          "limit": 59.52,
+                          "price": 2.083,
+                          "size": 124
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2GAME-26DEC041000LTBTF-LT:no",
+                      "lay": [
+                        {
+                          "cents": 0.62,
+                          "limit": 388.12,
+                          "price": 1.613,
+                          "size": 626
+                        },
+                        {
+                          "cents": 0.63,
+                          "limit": 94.5,
+                          "price": 1.587,
+                          "size": 150
+                        },
+                        {
+                          "cents": 0.64,
+                          "limit": 213.76,
+                          "price": 1.562,
+                          "size": 334
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "173": {
+            "bookmakerMarketId": "KXCS2TOTALMAPS-26DEC041000LTBTF",
+            "marketActive": true,
+            "outcomes": {
+              "173": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2totalmaps-26dec041000ltbtf?marketTicker=kxcs2totalmaps-26dec041000ltbtf-3",
+                    "bookmakerOutcomeId": "KXCS2TOTALMAPS-26DEC041000LTBTF-3:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:08:15.282Z",
+                    "changedAt": "2026-12-04T07:08:15.380Z",
+                    "limit": 1.72,
+                    "playerName": null,
+                    "price": 1.163,
+                    "priceAmerican": "-613",
+                    "priceFractional": "15/92",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.86,
+                          "limit": 1.72,
+                          "price": 1.163,
+                          "size": 2
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 0.87,
+                          "price": 1.149,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.89,
+                          "limit": 8.9,
+                          "price": 1.124,
+                          "size": 10
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2TOTALMAPS-26DEC041000LTBTF-3:no",
+                      "lay": [
+                        {
+                          "cents": 0.98,
+                          "limit": 31.84,
+                          "price": 1.02,
+                          "size": 32.49
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 247.5,
+                          "price": 1.01,
+                          "size": 250
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "174": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2totalmaps-26dec041000ltbtf?marketTicker=kxcs2totalmaps-26dec041000ltbtf-3",
+                    "bookmakerOutcomeId": "KXCS2TOTALMAPS-26DEC041000LTBTF-3:no",
+                    "bookmakerChangedAt": "2026-12-04T07:08:15.282Z",
+                    "changedAt": "2026-12-04T07:08:15.380Z",
+                    "limit": 31.84,
+                    "playerName": null,
+                    "price": 1.02,
+                    "priceAmerican": "-5000",
+                    "priceFractional": "1/50",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.98,
+                          "limit": 31.84,
+                          "price": 1.02,
+                          "size": 32.49
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 247.5,
+                          "price": 1.01,
+                          "size": 250
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2TOTALMAPS-26DEC041000LTBTF-3:yes",
+                      "lay": [
+                        {
+                          "cents": 0.86,
+                          "limit": 1.72,
+                          "price": 1.163,
+                          "size": 2
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 0.87,
+                          "price": 1.149,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.89,
+                          "limit": 8.9,
+                          "price": 1.124,
+                          "size": 10
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1725": {
+            "bookmakerMarketId": "KXCS2SPREAD-26DEC041000LTBTF",
+            "marketActive": true,
+            "outcomes": {
+              "1725": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2spread-26dec041000ltbtf?marketTicker=kxcs2spread-26dec041000ltbtf-btf2",
+                    "bookmakerOutcomeId": "KXCS2SPREAD-26DEC041000LTBTF-BTF2:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:08:07.154Z",
+                    "changedAt": "2026-12-04T07:08:07.229Z",
+                    "limit": 242.5,
+                    "playerName": null,
+                    "price": 1.031,
+                    "priceAmerican": "-3226",
+                    "priceFractional": "3/97",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.97,
+                          "limit": 242.5,
+                          "price": 1.031,
+                          "size": 250
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 271.26,
+                          "price": 1.01,
+                          "size": 274
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2SPREAD-26DEC041000LTBTF-BTF2:no",
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "1726": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2spread-26dec041000ltbtf?marketTicker=kxcs2spread-26dec041000ltbtf-btf2",
+                    "bookmakerOutcomeId": "KXCS2SPREAD-26DEC041000LTBTF-BTF2:no",
+                    "bookmakerChangedAt": "2026-12-04T07:08:07.154Z",
+                    "changedAt": "2026-12-04T07:08:07.229Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "bookmakerLayOutcomeId": "KXCS2SPREAD-26DEC041000LTBTF-BTF2:yes",
+                      "lay": [
+                        {
+                          "cents": 0.97,
+                          "limit": 242.5,
+                          "price": 1.031,
+                          "size": 250
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 271.26,
+                          "price": 1.01,
+                          "size": 274
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1737": {
+            "bookmakerMarketId": "KXCS2SPREAD-26DEC041000LTBTF",
+            "marketActive": true,
+            "outcomes": {
+              "1737": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2spread-26dec041000ltbtf?marketTicker=kxcs2spread-26dec041000ltbtf-lt2",
+                    "bookmakerOutcomeId": "KXCS2SPREAD-26DEC041000LTBTF-LT2:no",
+                    "bookmakerChangedAt": "2026-12-04T07:06:39.630Z",
+                    "changedAt": "2026-12-04T07:06:39.696Z",
+                    "limit": 29.1,
+                    "playerName": null,
+                    "price": 1.031,
+                    "priceAmerican": "-3226",
+                    "priceFractional": "3/97",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.97,
+                          "limit": 29.1,
+                          "price": 1.031,
+                          "size": 30
+                        },
+                        {
+                          "cents": 0.98,
+                          "limit": 250.27,
+                          "price": 1.02,
+                          "size": 255.38
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 247.5,
+                          "price": 1.01,
+                          "size": 250
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2SPREAD-26DEC041000LTBTF-LT2:yes",
+                      "lay": [
+                        {
+                          "cents": 0.92,
+                          "limit": 460,
+                          "price": 1.087,
+                          "size": 500
+                        },
+                        {
+                          "cents": 0.93,
+                          "limit": 232.5,
+                          "price": 1.075,
+                          "size": 250
+                        },
+                        {
+                          "cents": 0.94,
+                          "limit": 28.2,
+                          "price": 1.064,
+                          "size": 30
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1738": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2spread-26dec041000ltbtf?marketTicker=kxcs2spread-26dec041000ltbtf-lt2",
+                    "bookmakerOutcomeId": "KXCS2SPREAD-26DEC041000LTBTF-LT2:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:06:39.630Z",
+                    "changedAt": "2026-12-04T07:06:39.696Z",
+                    "limit": 460,
+                    "playerName": null,
+                    "price": 1.087,
+                    "priceAmerican": "-1149",
+                    "priceFractional": "2/23",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.92,
+                          "limit": 460,
+                          "price": 1.087,
+                          "size": 500
+                        },
+                        {
+                          "cents": 0.93,
+                          "limit": 232.5,
+                          "price": 1.075,
+                          "size": 250
+                        },
+                        {
+                          "cents": 0.94,
+                          "limit": 28.2,
+                          "price": 1.064,
+                          "size": 30
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2SPREAD-26DEC041000LTBTF-LT2:no",
+                      "lay": [
+                        {
+                          "cents": 0.97,
+                          "limit": 29.1,
+                          "price": 1.031,
+                          "size": 30
+                        },
+                        {
+                          "cents": 0.98,
+                          "limit": 250.27,
+                          "price": 1.02,
+                          "size": 255.38
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 247.5,
+                          "price": 1.01,
+                          "size": 250
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1747": {
+            "bookmakerMarketId": "KXCS2MAP-26DEC041000LTBTF-1",
+            "marketActive": true,
+            "outcomes": {
+              "1747": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-26dec041000ltbtf-1?marketTicker=kxcs2map-26dec041000ltbtf-1-btf",
+                    "bookmakerOutcomeId": "KXCS2MAP-26DEC041000LTBTF-1-BTF:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:07:59.186Z",
+                    "changedAt": "2026-12-04T07:07:59.279Z",
+                    "limit": 0.78,
+                    "playerName": null,
+                    "price": 1.282,
+                    "priceAmerican": "-355",
+                    "priceFractional": "11/39",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.78,
+                          "limit": 0.78,
+                          "price": 1.282,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.79,
+                          "limit": 0.79,
+                          "price": 1.266,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.83,
+                          "limit": 11.62,
+                          "price": 1.205,
+                          "size": 14
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2MAP-26DEC041000LTBTF-1-BTF:no",
+                      "lay": [
+                        {
+                          "cents": 0.47,
+                          "limit": 0.94,
+                          "price": 2.128,
+                          "size": 2
+                        },
+                        {
+                          "cents": 0.48,
+                          "limit": 0.48,
+                          "price": 2.083,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.51,
+                          "limit": 56.1,
+                          "price": 1.961,
+                          "size": 110
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1748": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-26dec041000ltbtf-1?marketTicker=kxcs2map-26dec041000ltbtf-1-lt",
+                    "bookmakerOutcomeId": "KXCS2MAP-26DEC041000LTBTF-1-LT:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:08:44.485Z",
+                    "changedAt": "2026-12-04T07:08:44.554Z",
+                    "limit": 1.02,
+                    "playerName": null,
+                    "price": 1.961,
+                    "priceAmerican": "-104",
+                    "priceFractional": "74/77",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.51,
+                          "limit": 1.02,
+                          "price": 1.961,
+                          "size": 2
+                        },
+                        {
+                          "cents": 0.53,
+                          "limit": 26.5,
+                          "price": 1.887,
+                          "size": 50
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 1.08,
+                          "price": 1.852,
+                          "size": 2
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2MAP-26DEC041000LTBTF-1-LT:no",
+                      "lay": [
+                        {
+                          "cents": 0.83,
+                          "limit": 8.3,
+                          "price": 1.205,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.84,
+                          "limit": 12.6,
+                          "price": 1.19,
+                          "size": 15
+                        },
+                        {
+                          "cents": 0.85,
+                          "limit": 65.45,
+                          "price": 1.176,
+                          "size": 77
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1749": {
+            "bookmakerMarketId": "KXCS2MAP-26DEC041000LTBTF-2",
+            "marketActive": true,
+            "outcomes": {
+              "1749": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-26dec041000ltbtf-2?marketTicker=kxcs2map-26dec041000ltbtf-2-btf",
+                    "bookmakerOutcomeId": "KXCS2MAP-26DEC041000LTBTF-2-BTF:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:07:27.946Z",
+                    "changedAt": "2026-12-04T07:07:28.010Z",
+                    "limit": 51.24,
+                    "playerName": null,
+                    "price": 1.639,
+                    "priceAmerican": "-156",
+                    "priceFractional": "23/36",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.61,
+                          "limit": 51.24,
+                          "price": 1.639,
+                          "size": 84
+                        },
+                        {
+                          "cents": 0.65,
+                          "limit": 71.5,
+                          "price": 1.538,
+                          "size": 110
+                        },
+                        {
+                          "cents": 0.7,
+                          "limit": 23.8,
+                          "price": 1.429,
+                          "size": 34
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2MAP-26DEC041000LTBTF-2-BTF:no",
+                      "lay": [
+                        {
+                          "cents": 0.55,
+                          "limit": 43.45,
+                          "price": 1.818,
+                          "size": 79
+                        },
+                        {
+                          "cents": 0.56,
+                          "limit": 0.56,
+                          "price": 1.786,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.59,
+                          "limit": 64.9,
+                          "price": 1.695,
+                          "size": 110
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1750": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-26dec041000ltbtf-2?marketTicker=kxcs2map-26dec041000ltbtf-2-lt",
+                    "bookmakerOutcomeId": "KXCS2MAP-26DEC041000LTBTF-2-LT:yes",
+                    "bookmakerChangedAt": "2026-12-04T07:07:27.744Z",
+                    "changedAt": "2026-12-04T07:07:27.810Z",
+                    "limit": 0.48,
+                    "playerName": null,
+                    "price": 2.083,
+                    "priceAmerican": "108",
+                    "priceFractional": "13/12",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.48,
+                          "limit": 0.48,
+                          "price": 2.083,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.49,
+                          "limit": 0.49,
+                          "price": 2.041,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.5,
+                          "limit": 42,
+                          "price": 2,
+                          "size": 84
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXCS2MAP-26DEC041000LTBTF-2-LT:no",
+                      "lay": [
+                        {
+                          "cents": 0.63,
+                          "limit": 21.42,
+                          "price": 1.587,
+                          "size": 34
+                        },
+                        {
+                          "cents": 0.64,
+                          "limit": 0.64,
+                          "price": 1.562,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.67,
+                          "limit": 73.7,
+                          "price": 1.493,
+                          "size": 110
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "polymarket": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "1497677",
+        "fixturePath": "https://polymarket.com/event/cs2-btf-lt-2026-12-04",
+        "suspended": false,
+        "markets": {
+          "171": {
+            "bookmakerMarketId": "7547178",
+            "marketActive": true,
+            "outcomes": {
+              "171": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "769555485379491616511335493583698329761526077218722046837670644853164212224",
+                    "bookmakerChangedAt": "2026-12-04T07:07:21.319Z",
+                    "changedAt": "2026-12-04T07:07:21.364Z",
+                    "limit": 15.71,
+                    "playerName": null,
+                    "price": 1.613,
+                    "priceAmerican": "-163",
+                    "priceFractional": "19/31",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.62,
+                          "limit": 15.71,
+                          "price": 1.613,
+                          "size": 25.34
+                        },
+                        {
+                          "cents": 0.63,
+                          "limit": 25.2,
+                          "price": 1.587,
+                          "size": 40
+                        },
+                        {
+                          "cents": 0.64,
+                          "limit": 384,
+                          "price": 1.562,
+                          "size": 600
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "769555485379491616511335493583698329761526077218722046837670644853164212225",
+                      "lay": [
+                        {
+                          "cents": 0.49,
+                          "limit": 106.04,
+                          "price": 2.041,
+                          "size": 216.41
+                        },
+                        {
+                          "cents": 0.53,
+                          "limit": 135.15,
+                          "price": 1.887,
+                          "size": 255
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 21.6,
+                          "price": 1.852,
+                          "size": 40
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "172": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "769555485379491616511335493583698329761526077218722046837670644853164212225",
+                    "bookmakerChangedAt": "2026-12-04T07:07:21.319Z",
+                    "changedAt": "2026-12-04T07:07:21.364Z",
+                    "limit": 106.04,
+                    "playerName": null,
+                    "price": 2.041,
+                    "priceAmerican": "104",
+                    "priceFractional": "76/73",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.49,
+                          "limit": 106.04,
+                          "price": 2.041,
+                          "size": 216.41
+                        },
+                        {
+                          "cents": 0.53,
+                          "limit": 135.15,
+                          "price": 1.887,
+                          "size": 255
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 21.6,
+                          "price": 1.852,
+                          "size": 40
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "769555485379491616511335493583698329761526077218722046837670644853164212224",
+                      "lay": [
+                        {
+                          "cents": 0.62,
+                          "limit": 15.71,
+                          "price": 1.613,
+                          "size": 25.34
+                        },
+                        {
+                          "cents": 0.63,
+                          "limit": 25.2,
+                          "price": 1.587,
+                          "size": 40
+                        },
+                        {
+                          "cents": 0.64,
+                          "limit": 384,
+                          "price": 1.562,
+                          "size": 600
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "173": {
+            "bookmakerMarketId": "7547179",
+            "marketActive": true,
+            "outcomes": {
+              "173": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "594894913844429228339461124235139400657326671203577591730716547579427946496",
+                    "bookmakerChangedAt": "2026-12-04T06:59:10.983Z",
+                    "changedAt": "2026-12-04T06:59:11.022Z",
+                    "limit": 89,
+                    "playerName": null,
+                    "price": 1.124,
+                    "priceAmerican": "-806",
+                    "priceFractional": "12/97",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.89,
+                          "limit": 89,
+                          "price": 1.124,
+                          "size": 100
+                        },
+                        {
+                          "cents": 0.92,
+                          "limit": 6.58,
+                          "price": 1.087,
+                          "size": 7.15
+                        },
+                        {
+                          "cents": 0.93,
+                          "limit": 26.57,
+                          "price": 1.075,
+                          "size": 28.57
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "594894913844429228339461124235139400657326671203577591730716547579427946497",
+                      "lay": [
+                        {
+                          "cents": 0.91,
+                          "limit": 95.93,
+                          "price": 1.099,
+                          "size": 105.42
+                        },
+                        {
+                          "cents": 0.97,
+                          "limit": 30.89,
+                          "price": 1.031,
+                          "size": 31.85
+                        },
+                        {
+                          "cents": 0.98,
+                          "limit": 174.19,
+                          "price": 1.02,
+                          "size": 177.74
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "174": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "594894913844429228339461124235139400657326671203577591730716547579427946497",
+                    "bookmakerChangedAt": "2026-12-04T06:59:10.983Z",
+                    "changedAt": "2026-12-04T06:59:11.022Z",
+                    "limit": 95.93,
+                    "playerName": null,
+                    "price": 1.099,
+                    "priceAmerican": "-1010",
+                    "priceFractional": "9/91",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.91,
+                          "limit": 95.93,
+                          "price": 1.099,
+                          "size": 105.42
+                        },
+                        {
+                          "cents": 0.97,
+                          "limit": 30.89,
+                          "price": 1.031,
+                          "size": 31.85
+                        },
+                        {
+                          "cents": 0.98,
+                          "limit": 174.19,
+                          "price": 1.02,
+                          "size": 177.74
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "594894913844429228339461124235139400657326671203577591730716547579427946496",
+                      "lay": [
+                        {
+                          "cents": 0.89,
+                          "limit": 89,
+                          "price": 1.124,
+                          "size": 100
+                        },
+                        {
+                          "cents": 0.92,
+                          "limit": 6.58,
+                          "price": 1.087,
+                          "size": 7.15
+                        },
+                        {
+                          "cents": 0.93,
+                          "limit": 26.57,
+                          "price": 1.075,
+                          "size": 28.57
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1725": {
+            "bookmakerMarketId": "7571609",
+            "marketActive": true,
+            "outcomes": {
+              "1725": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "875344012183136066474584398201436909161763011061617055593666620342252077056",
+                    "bookmakerChangedAt": "2026-12-04T07:08:43.027Z",
+                    "changedAt": "2026-12-04T07:08:43.068Z",
+                    "limit": 23.07,
+                    "playerName": null,
+                    "price": 3.125,
+                    "priceAmerican": "212",
+                    "priceFractional": "17/8",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.32,
+                          "limit": 23.07,
+                          "price": 3.125,
+                          "size": 72.09
+                        },
+                        {
+                          "cents": 0.45,
+                          "limit": 16.36,
+                          "price": 2.222,
+                          "size": 36.36
+                        },
+                        {
+                          "cents": 0.48,
+                          "limit": 18.47,
+                          "price": 2.083,
+                          "size": 38.47
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "875344012183136066474584398201436909161763011061617055593666620342252077057",
+                      "lay": [
+                        {
+                          "cents": 0.72,
+                          "limit": 257.17,
+                          "price": 1.389,
+                          "size": 357.18
+                        },
+                        {
+                          "cents": 0.78,
+                          "limit": 45.01,
+                          "price": 1.282,
+                          "size": 57.7
+                        },
+                        {
+                          "cents": 0.79,
+                          "limit": 94.8,
+                          "price": 1.266,
+                          "size": 120
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1726": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "875344012183136066474584398201436909161763011061617055593666620342252077057",
+                    "bookmakerChangedAt": "2026-12-04T07:08:43.027Z",
+                    "changedAt": "2026-12-04T07:08:43.068Z",
+                    "limit": 257.17,
+                    "playerName": null,
+                    "price": 1.389,
+                    "priceAmerican": "-257",
+                    "priceFractional": "7/18",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.72,
+                          "limit": 257.17,
+                          "price": 1.389,
+                          "size": 357.18
+                        },
+                        {
+                          "cents": 0.78,
+                          "limit": 45.01,
+                          "price": 1.282,
+                          "size": 57.7
+                        },
+                        {
+                          "cents": 0.79,
+                          "limit": 94.8,
+                          "price": 1.266,
+                          "size": 120
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "875344012183136066474584398201436909161763011061617055593666620342252077056",
+                      "lay": [
+                        {
+                          "cents": 0.32,
+                          "limit": 23.07,
+                          "price": 3.125,
+                          "size": 72.09
+                        },
+                        {
+                          "cents": 0.45,
+                          "limit": 16.36,
+                          "price": 2.222,
+                          "size": 36.36
+                        },
+                        {
+                          "cents": 0.48,
+                          "limit": 18.47,
+                          "price": 2.083,
+                          "size": 38.47
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1747": {
+            "bookmakerMarketId": "7547176",
+            "marketActive": true,
+            "outcomes": {
+              "1747": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "655848205764360720352144228330821410085269643247623250802038969658995900416",
+                    "bookmakerChangedAt": "2026-12-04T07:07:59.754Z",
+                    "changedAt": "2026-12-04T07:07:59.820Z",
+                    "limit": 15.75,
+                    "playerName": null,
+                    "price": 1.19,
+                    "priceAmerican": "-526",
+                    "priceFractional": "19/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.84,
+                          "limit": 15.75,
+                          "price": 1.19,
+                          "size": 18.75
+                        },
+                        {
+                          "cents": 0.85,
+                          "limit": 25.5,
+                          "price": 1.176,
+                          "size": 30
+                        },
+                        {
+                          "cents": 0.86,
+                          "limit": 13.42,
+                          "price": 1.163,
+                          "size": 15.6
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "655848205764360720352144228330821410085269643247623250802038969658995900417",
+                      "lay": [
+                        {
+                          "cents": 0.53,
+                          "limit": 7.95,
+                          "price": 1.887,
+                          "size": 15
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 12.2,
+                          "price": 1.852,
+                          "size": 22.6
+                        },
+                        {
+                          "cents": 0.56,
+                          "limit": 22.62,
+                          "price": 1.786,
+                          "size": 40.4
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1748": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "655848205764360720352144228330821410085269643247623250802038969658995900417",
+                    "bookmakerChangedAt": "2026-12-04T07:07:59.754Z",
+                    "changedAt": "2026-12-04T07:07:59.820Z",
+                    "limit": 7.95,
+                    "playerName": null,
+                    "price": 1.887,
+                    "priceAmerican": "-113",
+                    "priceFractional": "55/62",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.53,
+                          "limit": 7.95,
+                          "price": 1.887,
+                          "size": 15
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 12.2,
+                          "price": 1.852,
+                          "size": 22.6
+                        },
+                        {
+                          "cents": 0.56,
+                          "limit": 22.62,
+                          "price": 1.786,
+                          "size": 40.4
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "655848205764360720352144228330821410085269643247623250802038969658995900416",
+                      "lay": [
+                        {
+                          "cents": 0.84,
+                          "limit": 15.75,
+                          "price": 1.19,
+                          "size": 18.75
+                        },
+                        {
+                          "cents": 0.85,
+                          "limit": 25.5,
+                          "price": 1.176,
+                          "size": 30
+                        },
+                        {
+                          "cents": 0.86,
+                          "limit": 13.42,
+                          "price": 1.163,
+                          "size": 15.6
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1749": {
+            "bookmakerMarketId": "7547177",
+            "marketActive": true,
+            "outcomes": {
+              "1749": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "892410193561107172609378383902568085199971906757190112078441271767169236992",
+                    "bookmakerChangedAt": "2026-12-04T07:03:01.303Z",
+                    "changedAt": "2026-12-04T07:03:01.316Z",
+                    "limit": 62.54,
+                    "playerName": null,
+                    "price": 1.786,
+                    "priceAmerican": "-127",
+                    "priceFractional": "11/14",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.56,
+                          "limit": 62.54,
+                          "price": 1.786,
+                          "size": 111.67
+                        },
+                        {
+                          "cents": 0.64,
+                          "limit": 10.75,
+                          "price": 1.562,
+                          "size": 16.8
+                        },
+                        {
+                          "cents": 0.7,
+                          "limit": 27.55,
+                          "price": 1.429,
+                          "size": 39.36
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "892410193561107172609378383902568085199971906757190112078441271767169236993",
+                      "lay": [
+                        {
+                          "cents": 0.48,
+                          "limit": 44.45,
+                          "price": 2.083,
+                          "size": 92.61
+                        },
+                        {
+                          "cents": 0.53,
+                          "limit": 9.12,
+                          "price": 1.887,
+                          "size": 17.2
+                        },
+                        {
+                          "cents": 0.58,
+                          "limit": 9.22,
+                          "price": 1.724,
+                          "size": 15.9
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1750": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "892410193561107172609378383902568085199971906757190112078441271767169236993",
+                    "bookmakerChangedAt": "2026-12-04T07:03:01.303Z",
+                    "changedAt": "2026-12-04T07:03:01.316Z",
+                    "limit": 44.45,
+                    "playerName": null,
+                    "price": 2.083,
+                    "priceAmerican": "108",
+                    "priceFractional": "13/12",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.48,
+                          "limit": 44.45,
+                          "price": 2.083,
+                          "size": 92.61
+                        },
+                        {
+                          "cents": 0.53,
+                          "limit": 9.12,
+                          "price": 1.887,
+                          "size": 17.2
+                        },
+                        {
+                          "cents": 0.58,
+                          "limit": 9.22,
+                          "price": 1.724,
+                          "size": 15.9
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "892410193561107172609378383902568085199971906757190112078441271767169236992",
+                      "lay": [
+                        {
+                          "cents": 0.56,
+                          "limit": 62.54,
+                          "price": 1.786,
+                          "size": 111.67
+                        },
+                        {
+                          "cents": 0.64,
+                          "limit": 10.75,
+                          "price": 1.562,
+                          "size": 16.8
+                        },
+                        {
+                          "cents": 0.7,
+                          "limit": 27.55,
+                          "price": 1.429,
+                          "size": 39.36
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "polymarket.us": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "341229",
+        "fixturePath": "https://polymarket.us/sports/cs2/cs2-btf-lt-2026-12-04",
+        "suspended": false,
+        "markets": {
+          "171": {
+            "bookmakerMarketId": "3166836",
+            "marketActive": true,
+            "outcomes": {
+              "171": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6332988",
+                    "bookmakerChangedAt": "2026-12-04T07:06:41.756Z",
+                    "changedAt": "2026-12-04T07:06:41.836Z",
+                    "limit": 0.01,
+                    "playerName": null,
+                    "price": 1.724,
+                    "priceAmerican": "-138",
+                    "priceFractional": "21/29",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.58,
+                          "limit": 0.01,
+                          "price": 1.7241,
+                          "size": 0.01
+                        },
+                        {
+                          "cents": 0.59,
+                          "limit": 1.77,
+                          "price": 1.6949,
+                          "size": 3
+                        },
+                        {
+                          "cents": 0.6,
+                          "limit": 1092.79,
+                          "price": 1.6667,
+                          "size": 1821.31
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6332989",
+                      "lay": [
+                        {
+                          "cents": 0.46,
+                          "limit": 13.89,
+                          "price": 2.1739,
+                          "size": 30.19
+                        },
+                        {
+                          "cents": 0.47,
+                          "limit": 0,
+                          "price": 2.1277,
+                          "size": 0.01
+                        },
+                        {
+                          "cents": 0.48,
+                          "limit": 78.64,
+                          "price": 2.0833,
+                          "size": 163.84
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "172": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6332989",
+                    "bookmakerChangedAt": "2026-12-04T07:06:41.756Z",
+                    "changedAt": "2026-12-04T07:06:41.836Z",
+                    "limit": 13.89,
+                    "playerName": null,
+                    "price": 2.174,
+                    "priceAmerican": "117",
+                    "priceFractional": "27/23",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.46,
+                          "limit": 13.89,
+                          "price": 2.1739,
+                          "size": 30.19
+                        },
+                        {
+                          "cents": 0.47,
+                          "limit": 0,
+                          "price": 2.1277,
+                          "size": 0.01
+                        },
+                        {
+                          "cents": 0.48,
+                          "limit": 78.64,
+                          "price": 2.0833,
+                          "size": 163.84
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6332988",
+                      "lay": [
+                        {
+                          "cents": 0.58,
+                          "limit": 0.01,
+                          "price": 1.7241,
+                          "size": 0.01
+                        },
+                        {
+                          "cents": 0.59,
+                          "limit": 1.77,
+                          "price": 1.6949,
+                          "size": 3
+                        },
+                        {
+                          "cents": 0.6,
+                          "limit": 1092.79,
+                          "price": 1.6667,
+                          "size": 1821.31
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "173": {
+            "bookmakerMarketId": "3204471",
+            "marketActive": true,
+            "outcomes": {
+              "173": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6408256",
+                    "bookmakerChangedAt": "2026-12-04T06:56:42.860Z",
+                    "changedAt": "2026-12-04T06:56:46.946Z",
+                    "limit": 0.99,
+                    "playerName": null,
+                    "price": 1.01,
+                    "priceAmerican": "-10000",
+                    "priceFractional": "1/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.99,
+                          "limit": 0.99,
+                          "price": 1.0101,
+                          "size": 1
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6408257",
+                      "lay": [
+                        {
+                          "cents": 0.99,
+                          "limit": 3.96,
+                          "price": 1.0101,
+                          "size": 4
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "174": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6408257",
+                    "bookmakerChangedAt": "2026-12-04T06:56:42.860Z",
+                    "changedAt": "2026-12-04T06:56:46.946Z",
+                    "limit": 3.96,
+                    "playerName": null,
+                    "price": 1.01,
+                    "priceAmerican": "-10000",
+                    "priceFractional": "1/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.99,
+                          "limit": 3.96,
+                          "price": 1.0101,
+                          "size": 4
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6408256",
+                      "lay": [
+                        {
+                          "cents": 0.99,
+                          "limit": 0.99,
+                          "price": 1.0101,
+                          "size": 1
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1747": {
+            "bookmakerMarketId": "3167265",
+            "marketActive": true,
+            "outcomes": {
+              "1747": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6333846",
+                    "bookmakerChangedAt": "2026-12-04T07:08:23.177Z",
+                    "changedAt": "2026-12-04T07:08:23.324Z",
+                    "limit": 0.84,
+                    "playerName": null,
+                    "price": 1.19,
+                    "priceAmerican": "-526",
+                    "priceFractional": "19/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.84,
+                          "limit": 0.84,
+                          "price": 1.1905,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.85,
+                          "limit": 18.7,
+                          "price": 1.1765,
+                          "size": 22
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 37.41,
+                          "price": 1.1494,
+                          "size": 43
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6333847",
+                      "lay": [
+                        {
+                          "cents": 0.51,
+                          "limit": 0.03,
+                          "price": 1.9608,
+                          "size": 0.06
+                        },
+                        {
+                          "cents": 0.98,
+                          "limit": 9.8,
+                          "price": 1.0204,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 543.51,
+                          "price": 1.0101,
+                          "size": 549
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1748": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6333847",
+                    "bookmakerChangedAt": "2026-12-04T07:08:23.177Z",
+                    "changedAt": "2026-12-04T07:08:23.324Z",
+                    "limit": 0.03,
+                    "playerName": null,
+                    "price": 1.961,
+                    "priceAmerican": "-104",
+                    "priceFractional": "74/77",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.51,
+                          "limit": 0.03,
+                          "price": 1.9608,
+                          "size": 0.06
+                        },
+                        {
+                          "cents": 0.98,
+                          "limit": 9.8,
+                          "price": 1.0204,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 543.51,
+                          "price": 1.0101,
+                          "size": 549
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6333846",
+                      "lay": [
+                        {
+                          "cents": 0.84,
+                          "limit": 0.84,
+                          "price": 1.1905,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.85,
+                          "limit": 18.7,
+                          "price": 1.1765,
+                          "size": 22
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 37.41,
+                          "price": 1.1494,
+                          "size": 43
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1749": {
+            "bookmakerMarketId": "3167266",
+            "marketActive": true,
+            "outcomes": {
+              "1749": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6333848",
+                    "bookmakerChangedAt": "2026-12-04T07:08:41.869Z",
+                    "changedAt": "2026-12-04T07:08:42.015Z",
+                    "limit": 8.9,
+                    "playerName": null,
+                    "price": 1.124,
+                    "priceAmerican": "-806",
+                    "priceFractional": "12/97",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.89,
+                          "limit": 8.9,
+                          "price": 1.1236,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.9,
+                          "limit": 384.3,
+                          "price": 1.1111,
+                          "size": 427
+                        },
+                        {
+                          "cents": 0.98,
+                          "limit": 917.28,
+                          "price": 1.0204,
+                          "size": 936
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6333849",
+                      "lay": [
+                        {
+                          "cents": 0.79,
+                          "limit": 7.9,
+                          "price": 1.2658,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 9.5,
+                          "price": 1.0526,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.96,
+                          "limit": 888.96,
+                          "price": 1.0417,
+                          "size": 926
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1750": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6333849",
+                    "bookmakerChangedAt": "2026-12-04T07:08:41.869Z",
+                    "changedAt": "2026-12-04T07:08:42.015Z",
+                    "limit": 7.9,
+                    "playerName": null,
+                    "price": 1.266,
+                    "priceAmerican": "-376",
+                    "priceFractional": "25/94",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.79,
+                          "limit": 7.9,
+                          "price": 1.2658,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 9.5,
+                          "price": 1.0526,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.96,
+                          "limit": 888.96,
+                          "price": 1.0417,
+                          "size": 926
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "6333848",
+                      "lay": [
+                        {
+                          "cents": 0.89,
+                          "limit": 8.9,
+                          "price": 1.1236,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.9,
+                          "limit": 384.3,
+                          "price": 1.1111,
+                          "size": 427
+                        },
+                        {
+                          "cents": 0.98,
+                          "limit": 917.28,
+                          "price": 1.0204,
+                          "size": 936
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "sx.bet": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "N1832134",
+        "fixturePath": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134/MONEY_LINE",
+        "suspended": false,
+        "markets": {
+          "171": {
+            "bookmakerMarketId": "0x6755bba9d7fec1e85b2a7dbea75b694bbd2e571001e359aac1ba9b9591939d30",
+            "marketActive": true,
+            "outcomes": {
+              "171": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134/TEAM_ONE_MONEY_LINE",
+                    "bookmakerOutcomeId": "0x6755bba9d7fec1e85b2a7dbea75b694bbd2e571001e359aac1ba9b9591939d30:outcomeOne",
+                    "bookmakerChangedAt": "2026-12-04T07:08:27.623Z",
+                    "changedAt": "2026-12-04T07:08:27.835Z",
+                    "limit": 20.55,
+                    "playerName": null,
+                    "price": 1.626,
+                    "priceAmerican": "-160",
+                    "priceFractional": "62/99",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.615,
+                          "limit": 20.545,
+                          "price": 1.626
+                        },
+                        {
+                          "cents": 0.6452,
+                          "limit": 127.992,
+                          "price": 1.55
+                        }
+                      ],
+                      "betDelay": 0,
+                      "bookmakerLayOutcomeId": "0x6755bba9d7fec1e85b2a7dbea75b694bbd2e571001e359aac1ba9b9591939d30:outcomeTwo",
+                      "lay": [
+                        {
+                          "cents": 0.4751,
+                          "limit": 17.323,
+                          "price": 2.105
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "172": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134/TEAM_TWO_MONEY_LINE",
+                    "bookmakerOutcomeId": "0x6755bba9d7fec1e85b2a7dbea75b694bbd2e571001e359aac1ba9b9591939d30:outcomeTwo",
+                    "bookmakerChangedAt": "2026-12-04T07:08:27.623Z",
+                    "changedAt": "2026-12-04T07:08:27.835Z",
+                    "limit": 17.32,
+                    "playerName": null,
+                    "price": 2.105,
+                    "priceAmerican": "110",
+                    "priceFractional": "21/19",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.4751,
+                          "limit": 17.323,
+                          "price": 2.105
+                        }
+                      ],
+                      "betDelay": 0,
+                      "bookmakerLayOutcomeId": "0x6755bba9d7fec1e85b2a7dbea75b694bbd2e571001e359aac1ba9b9591939d30:outcomeOne",
+                      "lay": [
+                        {
+                          "cents": 0.615,
+                          "limit": 20.545,
+                          "price": 1.626
+                        },
+                        {
+                          "cents": 0.6452,
+                          "limit": 127.992,
+                          "price": 1.55
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "173": {
+            "bookmakerMarketId": "0x110dc55b36c5ee1f02d8339784fc41bb8b7f250421e82bfd4bf942654627ad97",
+            "marketActive": true,
+            "outcomes": {
+              "173": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x110dc55b36c5ee1f02d8339784fc41bb8b7f250421e82bfd4bf942654627ad97:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "174": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x110dc55b36c5ee1f02d8339784fc41bb8b7f250421e82bfd4bf942654627ad97:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1725": {
+            "bookmakerMarketId": "0x375395161c13f95680d8f01048046410453a2760478c16e865a664a1e6460837",
+            "marketActive": true,
+            "outcomes": {
+              "1725": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134/SPREAD/0x375395161c13f95680d8f01048046410453a2760478c16e865a664a1e6460837",
+                    "bookmakerOutcomeId": "0x375395161c13f95680d8f01048046410453a2760478c16e865a664a1e6460837:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "1726": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134/SPREAD/0x375395161c13f95680d8f01048046410453a2760478c16e865a664a1e6460837",
+                    "bookmakerOutcomeId": "0x375395161c13f95680d8f01048046410453a2760478c16e865a664a1e6460837:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1747": {
+            "bookmakerMarketId": "0x4132b0ba046cd2d0cba3ae97ae4e4f2aafe468d7ff0a4cc16389dbfcd8e0d83d",
+            "marketActive": true,
+            "outcomes": {
+              "1747": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x4132b0ba046cd2d0cba3ae97ae4e4f2aafe468d7ff0a4cc16389dbfcd8e0d83d:outcomeOne",
+                    "bookmakerChangedAt": "2026-12-04T07:07:59.355Z",
+                    "changedAt": "2026-12-04T07:07:59.560Z",
+                    "limit": 17.9,
+                    "playerName": null,
+                    "price": 1.168,
+                    "priceAmerican": "-595",
+                    "priceFractional": "16/95",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.8562,
+                          "limit": 17.901,
+                          "price": 1.168
+                        },
+                        {
+                          "cents": 0.8666,
+                          "limit": 17.705,
+                          "price": 1.154
+                        }
+                      ],
+                      "betDelay": 0,
+                      "bookmakerLayOutcomeId": "0x4132b0ba046cd2d0cba3ae97ae4e4f2aafe468d7ff0a4cc16389dbfcd8e0d83d:outcomeTwo",
+                      "lay": [
+                        {
+                          "cents": 0.535,
+                          "limit": 12.091,
+                          "price": 1.869
+                        },
+                        {
+                          "cents": 0.5549,
+                          "limit": 5.896,
+                          "price": 1.802
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1748": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x4132b0ba046cd2d0cba3ae97ae4e4f2aafe468d7ff0a4cc16389dbfcd8e0d83d:outcomeTwo",
+                    "bookmakerChangedAt": "2026-12-04T07:07:59.355Z",
+                    "changedAt": "2026-12-04T07:07:59.560Z",
+                    "limit": 12.09,
+                    "playerName": null,
+                    "price": 1.869,
+                    "priceAmerican": "-115",
+                    "priceFractional": "73/84",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.535,
+                          "limit": 12.091,
+                          "price": 1.869
+                        },
+                        {
+                          "cents": 0.5549,
+                          "limit": 5.896,
+                          "price": 1.802
+                        }
+                      ],
+                      "betDelay": 0,
+                      "bookmakerLayOutcomeId": "0x4132b0ba046cd2d0cba3ae97ae4e4f2aafe468d7ff0a4cc16389dbfcd8e0d83d:outcomeOne",
+                      "lay": [
+                        {
+                          "cents": 0.8562,
+                          "limit": 17.901,
+                          "price": 1.168
+                        },
+                        {
+                          "cents": 0.8666,
+                          "limit": 17.705,
+                          "price": 1.154
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1749": {
+            "bookmakerMarketId": "0x15db9726e5b5f6896ab3e1b4ca2df26c98cd71d99148970924273a37d3fea544",
+            "marketActive": true,
+            "outcomes": {
+              "1749": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x15db9726e5b5f6896ab3e1b4ca2df26c98cd71d99148970924273a37d3fea544:outcomeOne",
+                    "bookmakerChangedAt": "2026-12-04T07:08:19.825Z",
+                    "changedAt": "2026-12-04T07:08:20.072Z",
+                    "limit": 76.05,
+                    "playerName": null,
+                    "price": 1.578,
+                    "priceAmerican": "-173",
+                    "priceFractional": "37/64",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.6337,
+                          "limit": 76.05,
+                          "price": 1.578
+                        },
+                        {
+                          "cents": 0.6349,
+                          "limit": 10.697,
+                          "price": 1.575
+                        },
+                        {
+                          "cents": 0.694,
+                          "limit": 25.537,
+                          "price": 1.441
+                        }
+                      ],
+                      "betDelay": 0,
+                      "bookmakerLayOutcomeId": "0x15db9726e5b5f6896ab3e1b4ca2df26c98cd71d99148970924273a37d3fea544:outcomeTwo",
+                      "lay": [
+                        {
+                          "cents": 0.5238,
+                          "limit": 49.756,
+                          "price": 1.909
+                        },
+                        {
+                          "cents": 0.5249,
+                          "limit": 9.03,
+                          "price": 1.905
+                        },
+                        {
+                          "cents": 0.575,
+                          "limit": 9.164,
+                          "price": 1.739
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1750": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x15db9726e5b5f6896ab3e1b4ca2df26c98cd71d99148970924273a37d3fea544:outcomeTwo",
+                    "bookmakerChangedAt": "2026-12-04T07:08:19.825Z",
+                    "changedAt": "2026-12-04T07:08:20.072Z",
+                    "limit": 49.76,
+                    "playerName": null,
+                    "price": 1.909,
+                    "priceAmerican": "-110",
+                    "priceFractional": "10/11",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.5238,
+                          "limit": 49.756,
+                          "price": 1.909
+                        },
+                        {
+                          "cents": 0.5249,
+                          "limit": 9.03,
+                          "price": 1.905
+                        },
+                        {
+                          "cents": 0.575,
+                          "limit": 9.164,
+                          "price": 1.739
+                        }
+                      ],
+                      "betDelay": 0,
+                      "bookmakerLayOutcomeId": "0x15db9726e5b5f6896ab3e1b4ca2df26c98cd71d99148970924273a37d3fea544:outcomeOne",
+                      "lay": [
+                        {
+                          "cents": 0.6337,
+                          "limit": 76.05,
+                          "price": 1.578
+                        },
+                        {
+                          "cents": 0.6349,
+                          "limit": 10.697,
+                          "price": 1.575
+                        },
+                        {
+                          "cents": 0.694,
+                          "limit": 25.537,
+                          "price": 1.441
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1751": {
+            "bookmakerMarketId": "0xe4b774e327f90ac9258bb44e8b797055ede1948234f3d5179fca721c8cc04399",
+            "marketActive": true,
+            "outcomes": {
+              "1751": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0xe4b774e327f90ac9258bb44e8b797055ede1948234f3d5179fca721c8cc04399:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "1752": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0xe4b774e327f90ac9258bb44e8b797055ede1948234f3d5179fca721c8cc04399:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "172489": {
+            "bookmakerMarketId": "0x0101c5a6ec5a51ed7ff2c88e605049a3964b31ec92bc6a2b3edb4a00240b75d7",
+            "marketActive": true,
+            "outcomes": {
+              "172489": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x0101c5a6ec5a51ed7ff2c88e605049a3964b31ec92bc6a2b3edb4a00240b75d7:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "172490": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x0101c5a6ec5a51ed7ff2c88e605049a3964b31ec92bc6a2b3edb4a00240b75d7:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "172575": {
+            "bookmakerMarketId": "0xef33c2cf26f4991ac7f0325ab8a9cf7203571c468e11b1e262531f9adf99db80",
+            "marketActive": true,
+            "outcomes": {
+              "172575": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0xef33c2cf26f4991ac7f0325ab8a9cf7203571c468e11b1e262531f9adf99db80:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "172576": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0xef33c2cf26f4991ac7f0325ab8a9cf7203571c468e11b1e262531f9adf99db80:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "172661": {
+            "bookmakerMarketId": "0x0367a51aa5a846a063f4237bab6155ac9243d7545653af662c6bb5e5b249b17b",
+            "marketActive": true,
+            "outcomes": {
+              "172661": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x0367a51aa5a846a063f4237bab6155ac9243d7545653af662c6bb5e5b249b17b:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "172662": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x0367a51aa5a846a063f4237bab6155ac9243d7545653af662c6bb5e5b249b17b:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "172897": {
+            "bookmakerMarketId": "0x9401c733a7e538f75242ac255ea7b539aa0118c1cb8f41c740e14146735bf3db",
+            "marketActive": true,
+            "outcomes": {
+              "172897": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x9401c733a7e538f75242ac255ea7b539aa0118c1cb8f41c740e14146735bf3db:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "172898": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0x9401c733a7e538f75242ac255ea7b539aa0118c1cb8f41c740e14146735bf3db:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "172949": {
+            "bookmakerMarketId": "0xd3fbea4526d0adafdbaa8ffed9971a8f0a6b780c086091e2d47f727964612b08",
+            "marketActive": true,
+            "outcomes": {
+              "172949": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0xd3fbea4526d0adafdbaa8ffed9971a8f0a6b780c086091e2d47f727964612b08:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "172950": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0xd3fbea4526d0adafdbaa8ffed9971a8f0a6b780c086091e2d47f727964612b08:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "173001": {
+            "bookmakerMarketId": "0xbf11c1fcdc246e1028cc008b398b7d002c813b4ae2e05215d6bb72e82612ada7",
+            "marketActive": true,
+            "outcomes": {
+              "173001": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0xbf11c1fcdc246e1028cc008b398b7d002c813b4ae2e05215d6bb72e82612ada7:outcomeOne",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              },
+              "173002": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": "https://sx.bet/e-sports/counter-strike-cct-europe/game-lines/N1832134",
+                    "bookmakerOutcomeId": "0xbf11c1fcdc246e1028cc008b398b7d002c813b4ae2e05215d6bb72e82612ada7:outcomeTwo",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2026-12-04T06:44:07.234Z",
+                    "limit": 0,
+                    "playerName": null,
+                    "price": 1,
+                    "priceAmerican": "",
+                    "priceFractional": "",
+                    "mainLine": false,
+                    "exchangeMeta": {
+                      "back": [],
+                      "betDelay": 0,
+                      "lay": []
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
