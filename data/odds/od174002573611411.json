@@ -3604,7 +3604,7 @@
         "suspended": false,
         "markets": {
           "171": {
-            "bookmakerMarketId": "171",
+            "bookmakerMarketId": "172",
             "marketActive": true,
             "outcomes": {
               "171": {
@@ -4107,33 +4107,33 @@
                     "active": true,
                     "betslip": "https://kalshi.com/markets/kx/pro/kxcs2game-27jan030400bbvwra?marketTicker=kxcs2game-27jan030400bbvwra-wra",
                     "bookmakerOutcomeId": "KXCS2GAME-27JAN030400BBVWRA-WRA:yes",
-                    "bookmakerChangedAt": "2027-01-01T15:56:41.555Z",
-                    "changedAt": "2027-01-01T15:56:41.641Z",
-                    "limit": 1.68,
+                    "bookmakerChangedAt": "2027-01-01T21:43:44.694Z",
+                    "changedAt": "2027-01-01T21:43:44.760Z",
+                    "limit": 1.7,
                     "playerName": null,
-                    "price": 1.19,
-                    "priceAmerican": "-526",
-                    "priceFractional": "19/100",
+                    "price": 1.176,
+                    "priceAmerican": "-568",
+                    "priceFractional": "16/91",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.84,
-                          "limit": 1.68,
-                          "price": 1.19,
+                          "cents": 0.85,
+                          "limit": 1.7,
+                          "price": 1.176,
                           "size": 2
                         },
                         {
-                          "cents": 0.85,
-                          "limit": 167.46,
-                          "price": 1.176,
-                          "size": 197.01
+                          "cents": 0.86,
+                          "limit": 150.5,
+                          "price": 1.163,
+                          "size": 175
                         },
                         {
-                          "cents": 0.86,
-                          "limit": 168.56,
-                          "price": 1.163,
-                          "size": 196
+                          "cents": 0.87,
+                          "limit": 261,
+                          "price": 1.149,
+                          "size": 300
                         }
                       ],
                       "bookmakerLayOutcomeId": "KXCS2GAME-27JAN030400BBVWRA-WRA:no",
@@ -4146,9 +4146,9 @@
                         },
                         {
                           "cents": 0.22,
-                          "limit": 8.38,
+                          "limit": 0.02,
                           "price": 4.545,
-                          "size": 38.1
+                          "size": 0.1
                         },
                         {
                           "cents": 0.23,
@@ -4167,54 +4167,54 @@
                     "active": true,
                     "betslip": "https://kalshi.com/markets/kx/pro/kxcs2game-27jan030400bbvwra?marketTicker=kxcs2game-27jan030400bbvwra-bbv",
                     "bookmakerOutcomeId": "KXCS2GAME-27JAN030400BBVWRA-BBV:yes",
-                    "bookmakerChangedAt": "2027-01-01T15:56:10.208Z",
-                    "changedAt": "2027-01-01T15:56:10.259Z",
-                    "limit": 0.46,
+                    "bookmakerChangedAt": "2027-01-01T21:54:20.354Z",
+                    "changedAt": "2027-01-01T21:54:20.451Z",
+                    "limit": 0.24,
                     "playerName": null,
-                    "price": 4.348,
-                    "priceAmerican": "335",
-                    "priceFractional": "77/23",
+                    "price": 4.167,
+                    "priceAmerican": "317",
+                    "priceFractional": "19/6",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.23,
-                          "limit": 0.46,
-                          "price": 4.348,
-                          "size": 2
+                          "cents": 0.24,
+                          "limit": 0.24,
+                          "price": 4.167,
+                          "size": 1
                         },
                         {
                           "cents": 0.25,
-                          "limit": 10,
+                          "limit": 16.5,
                           "price": 4,
-                          "size": 40
+                          "size": 66
                         },
                         {
                           "cents": 0.26,
-                          "limit": 11.18,
+                          "limit": 10.66,
                           "price": 3.846,
-                          "size": 43
+                          "size": 41
                         }
                       ],
                       "bookmakerLayOutcomeId": "KXCS2GAME-27JAN030400BBVWRA-BBV:no",
                       "lay": [
                         {
-                          "cents": 0.84,
-                          "limit": 1.68,
-                          "price": 1.19,
-                          "size": 2
-                        },
-                        {
                           "cents": 0.85,
-                          "limit": 146.21,
+                          "limit": 26.35,
                           "price": 1.176,
-                          "size": 172.01
+                          "size": 31
                         },
                         {
                           "cents": 0.86,
-                          "limit": 166.84,
+                          "limit": 136.74,
                           "price": 1.163,
-                          "size": 194
+                          "size": 159
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 259.26,
+                          "price": 1.149,
+                          "size": 298
                         }
                       ]
                     }
@@ -4233,22 +4233,16 @@
                     "active": true,
                     "betslip": "https://kalshi.com/markets/kx/pro/kxcs2totalmaps-27jan030400bbvwra?marketTicker=kxcs2totalmaps-27jan030400bbvwra-3",
                     "bookmakerOutcomeId": "KXCS2TOTALMAPS-27JAN030400BBVWRA-3:yes",
-                    "bookmakerChangedAt": "2027-01-01T15:54:02.788Z",
-                    "changedAt": "2027-01-01T15:54:02.850Z",
-                    "limit": 0.04,
+                    "bookmakerChangedAt": "2027-01-01T21:52:46.860Z",
+                    "changedAt": "2027-01-01T21:52:46.924Z",
+                    "limit": 21.5,
                     "playerName": null,
-                    "price": 2.381,
-                    "priceAmerican": "138",
-                    "priceFractional": "29/21",
+                    "price": 2.326,
+                    "priceAmerican": "133",
+                    "priceFractional": "61/46",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
-                        {
-                          "cents": 0.42,
-                          "limit": 0.04,
-                          "price": 2.381,
-                          "size": 0.1
-                        },
                         {
                           "cents": 0.43,
                           "limit": 21.5,
@@ -4260,27 +4254,33 @@
                           "limit": 0.88,
                           "price": 2.273,
                           "size": 2
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 1.62,
+                          "price": 1.852,
+                          "size": 3
                         }
                       ],
                       "bookmakerLayOutcomeId": "KXCS2TOTALMAPS-27JAN030400BBVWRA-3:no",
                       "lay": [
                         {
-                          "cents": 0.66,
-                          "limit": 13.2,
-                          "price": 1.515,
+                          "cents": 0.67,
+                          "limit": 13.4,
+                          "price": 1.493,
                           "size": 20
                         },
                         {
-                          "cents": 0.69,
-                          "limit": 14.49,
-                          "price": 1.449,
-                          "size": 21
+                          "cents": 0.68,
+                          "limit": 0.07,
+                          "price": 1.471,
+                          "size": 0.1
                         },
                         {
-                          "cents": 0.74,
-                          "limit": 3.7,
-                          "price": 1.351,
-                          "size": 5
+                          "cents": 0.7,
+                          "limit": 1.4,
+                          "price": 1.429,
+                          "size": 2
                         }
                       ]
                     }
@@ -4293,43 +4293,37 @@
                     "active": true,
                     "betslip": "https://kalshi.com/markets/kx/pro/kxcs2totalmaps-27jan030400bbvwra?marketTicker=kxcs2totalmaps-27jan030400bbvwra-3",
                     "bookmakerOutcomeId": "KXCS2TOTALMAPS-27JAN030400BBVWRA-3:no",
-                    "bookmakerChangedAt": "2027-01-01T15:54:02.788Z",
-                    "changedAt": "2027-01-01T15:54:02.850Z",
-                    "limit": 13.2,
+                    "bookmakerChangedAt": "2027-01-01T21:52:46.860Z",
+                    "changedAt": "2027-01-01T21:52:46.924Z",
+                    "limit": 13.4,
                     "playerName": null,
-                    "price": 1.515,
-                    "priceAmerican": "-194",
-                    "priceFractional": "17/33",
+                    "price": 1.493,
+                    "priceAmerican": "-203",
+                    "priceFractional": "35/71",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.66,
-                          "limit": 13.2,
-                          "price": 1.515,
+                          "cents": 0.67,
+                          "limit": 13.4,
+                          "price": 1.493,
                           "size": 20
                         },
                         {
-                          "cents": 0.69,
-                          "limit": 14.49,
-                          "price": 1.449,
-                          "size": 21
+                          "cents": 0.68,
+                          "limit": 0.07,
+                          "price": 1.471,
+                          "size": 0.1
                         },
                         {
-                          "cents": 0.74,
-                          "limit": 3.7,
-                          "price": 1.351,
-                          "size": 5
+                          "cents": 0.7,
+                          "limit": 1.4,
+                          "price": 1.429,
+                          "size": 2
                         }
                       ],
                       "bookmakerLayOutcomeId": "KXCS2TOTALMAPS-27JAN030400BBVWRA-3:yes",
                       "lay": [
-                        {
-                          "cents": 0.42,
-                          "limit": 0.04,
-                          "price": 2.381,
-                          "size": 0.1
-                        },
                         {
                           "cents": 0.43,
                           "limit": 21.5,
@@ -4341,6 +4335,12 @@
                           "limit": 0.88,
                           "price": 2.273,
                           "size": 2
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 1.62,
+                          "price": 1.852,
+                          "size": 3
                         }
                       ]
                     }
@@ -4359,8 +4359,8 @@
                     "active": true,
                     "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-27jan030400bbvwra-1?marketTicker=kxcs2map-27jan030400bbvwra-1-wra",
                     "bookmakerOutcomeId": "KXCS2MAP-27JAN030400BBVWRA-1-WRA:yes",
-                    "bookmakerChangedAt": "2027-01-01T15:08:14.515Z",
-                    "changedAt": "2027-01-01T15:08:14.571Z",
+                    "bookmakerChangedAt": "2027-01-01T17:35:35.017Z",
+                    "changedAt": "2027-01-01T17:35:35.075Z",
                     "limit": 0.74,
                     "playerName": null,
                     "price": 1.351,
@@ -4419,8 +4419,8 @@
                     "active": true,
                     "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-27jan030400bbvwra-1?marketTicker=kxcs2map-27jan030400bbvwra-1-bbv",
                     "bookmakerOutcomeId": "KXCS2MAP-27JAN030400BBVWRA-1-BBV:yes",
-                    "bookmakerChangedAt": "2027-01-01T15:11:34.509Z",
-                    "changedAt": "2027-01-01T15:11:34.590Z",
+                    "bookmakerChangedAt": "2027-01-01T17:52:35.071Z",
+                    "changedAt": "2027-01-01T17:52:35.135Z",
                     "limit": 0.39,
                     "playerName": null,
                     "price": 2.564,
@@ -4463,10 +4463,10 @@
                           "size": 19
                         },
                         {
-                          "cents": 0.81,
-                          "limit": 0.89,
-                          "price": 1.235,
-                          "size": 1.1
+                          "cents": 0.79,
+                          "limit": 0.79,
+                          "price": 1.266,
+                          "size": 1
                         }
                       ]
                     }
@@ -4485,8 +4485,8 @@
                     "active": true,
                     "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-27jan030400bbvwra-2?marketTicker=kxcs2map-27jan030400bbvwra-2-wra",
                     "bookmakerOutcomeId": "KXCS2MAP-27JAN030400BBVWRA-2-WRA:yes",
-                    "bookmakerChangedAt": "2027-01-01T13:57:35.542Z",
-                    "changedAt": "2027-01-01T13:57:35.594Z",
+                    "bookmakerChangedAt": "2027-01-01T17:38:35.195Z",
+                    "changedAt": "2027-01-01T17:38:35.255Z",
                     "limit": 0.74,
                     "playerName": null,
                     "price": 1.351,
@@ -4545,8 +4545,8 @@
                     "active": true,
                     "betslip": "https://kalshi.com/markets/kx/pro/kxcs2map-27jan030400bbvwra-2?marketTicker=kxcs2map-27jan030400bbvwra-2-bbv",
                     "bookmakerOutcomeId": "KXCS2MAP-27JAN030400BBVWRA-2-BBV:yes",
-                    "bookmakerChangedAt": "2027-01-01T13:57:10.372Z",
-                    "changedAt": "2027-01-01T13:57:10.421Z",
+                    "bookmakerChangedAt": "2027-01-01T17:38:02.468Z",
+                    "changedAt": "2027-01-01T17:38:02.532Z",
                     "limit": 0.39,
                     "playerName": null,
                     "price": 2.564,
@@ -6513,54 +6513,54 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "673638709154194180135859685805892079864910046011388720360023299686435651584",
-                    "bookmakerChangedAt": "2027-01-01T15:56:54.293Z",
-                    "changedAt": "2027-01-01T15:56:54.656Z",
-                    "limit": 4.05,
+                    "bookmakerChangedAt": "2027-01-01T21:54:20.421Z",
+                    "changedAt": "2027-01-01T21:54:20.464Z",
+                    "limit": 265.74,
                     "playerName": null,
-                    "price": 1.235,
-                    "priceAmerican": "-426",
-                    "priceFractional": "4/17",
+                    "price": 1.163,
+                    "priceAmerican": "-613",
+                    "priceFractional": "15/92",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.81,
-                          "limit": 4.05,
-                          "price": 1.235,
-                          "size": 5
+                          "cents": 0.86,
+                          "limit": 265.74,
+                          "price": 1.163,
+                          "size": 309
                         },
                         {
-                          "cents": 0.84,
-                          "limit": 205.8,
-                          "price": 1.19,
-                          "size": 245
+                          "cents": 0.87,
+                          "limit": 153.99,
+                          "price": 1.149,
+                          "size": 177
                         },
                         {
-                          "cents": 0.85,
-                          "limit": 6.8,
-                          "price": 1.176,
-                          "size": 8
+                          "cents": 0.88,
+                          "limit": 163.68,
+                          "price": 1.136,
+                          "size": 186
                         }
                       ],
                       "bookmakerLayOutcomeId": "673638709154194180135859685805892079864910046011388720360023299686435651585",
                       "lay": [
                         {
-                          "cents": 0.24,
-                          "limit": 1.2,
-                          "price": 4.167,
-                          "size": 5
-                        },
-                        {
-                          "cents": 0.25,
-                          "limit": 8.25,
-                          "price": 4,
-                          "size": 33
+                          "cents": 0.26,
+                          "limit": 6.5,
+                          "price": 3.846,
+                          "size": 25
                         },
                         {
                           "cents": 0.27,
-                          "limit": 34.56,
+                          "limit": 89.37,
                           "price": 3.704,
-                          "size": 128
+                          "size": 331
+                        },
+                        {
+                          "cents": 0.29,
+                          "limit": 71.05,
+                          "price": 3.448,
+                          "size": 245
                         }
                       ]
                     }
@@ -6573,54 +6573,54 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "673638709154194180135859685805892079864910046011388720360023299686435651585",
-                    "bookmakerChangedAt": "2027-01-01T15:56:54.293Z",
-                    "changedAt": "2027-01-01T15:56:54.656Z",
-                    "limit": 1.2,
+                    "bookmakerChangedAt": "2027-01-01T21:54:20.421Z",
+                    "changedAt": "2027-01-01T21:54:20.464Z",
+                    "limit": 6.5,
                     "playerName": null,
-                    "price": 4.167,
-                    "priceAmerican": "317",
-                    "priceFractional": "19/6",
+                    "price": 3.846,
+                    "priceAmerican": "285",
+                    "priceFractional": "37/13",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.24,
-                          "limit": 1.2,
-                          "price": 4.167,
-                          "size": 5
-                        },
-                        {
-                          "cents": 0.25,
-                          "limit": 8.25,
-                          "price": 4,
-                          "size": 33
+                          "cents": 0.26,
+                          "limit": 6.5,
+                          "price": 3.846,
+                          "size": 25
                         },
                         {
                           "cents": 0.27,
-                          "limit": 34.56,
+                          "limit": 89.37,
                           "price": 3.704,
-                          "size": 128
+                          "size": 331
+                        },
+                        {
+                          "cents": 0.29,
+                          "limit": 71.05,
+                          "price": 3.448,
+                          "size": 245
                         }
                       ],
                       "bookmakerLayOutcomeId": "673638709154194180135859685805892079864910046011388720360023299686435651584",
                       "lay": [
                         {
-                          "cents": 0.81,
-                          "limit": 4.05,
-                          "price": 1.235,
-                          "size": 5
+                          "cents": 0.86,
+                          "limit": 265.74,
+                          "price": 1.163,
+                          "size": 309
                         },
                         {
-                          "cents": 0.84,
-                          "limit": 205.8,
-                          "price": 1.19,
-                          "size": 245
+                          "cents": 0.87,
+                          "limit": 153.99,
+                          "price": 1.149,
+                          "size": 177
                         },
                         {
-                          "cents": 0.85,
-                          "limit": 6.8,
-                          "price": 1.176,
-                          "size": 8
+                          "cents": 0.88,
+                          "limit": 163.68,
+                          "price": 1.136,
+                          "size": 186
                         }
                       ]
                     }
@@ -6639,48 +6639,48 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "844933211085621859728624230613915911892000719096144775478809557067821481984",
-                    "bookmakerChangedAt": "2027-01-01T15:56:53.191Z",
-                    "changedAt": "2027-01-01T15:56:53.239Z",
-                    "limit": 5,
+                    "bookmakerChangedAt": "2027-01-01T21:52:46.998Z",
+                    "changedAt": "2027-01-01T21:52:47.027Z",
+                    "limit": 27,
                     "playerName": null,
-                    "price": 2,
-                    "priceAmerican": "100",
-                    "priceFractional": "1/1",
+                    "price": 1.852,
+                    "priceAmerican": "-117",
+                    "priceFractional": "23/27",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.5,
-                          "limit": 5,
-                          "price": 2,
-                          "size": 10
+                          "cents": 0.54,
+                          "limit": 27,
+                          "price": 1.852,
+                          "size": 50
                         },
                         {
-                          "cents": 0.63,
-                          "limit": 12.6,
-                          "price": 1.587,
+                          "cents": 0.55,
+                          "limit": 11,
+                          "price": 1.818,
                           "size": 20
                         },
                         {
-                          "cents": 0.88,
-                          "limit": 4.4,
-                          "price": 1.136,
-                          "size": 5
+                          "cents": 0.58,
+                          "limit": 5.8,
+                          "price": 1.724,
+                          "size": 10
                         }
                       ],
                       "bookmakerLayOutcomeId": "844933211085621859728624230613915911892000719096144775478809557067821481985",
                       "lay": [
                         {
-                          "cents": 0.67,
-                          "limit": 13.4,
-                          "price": 1.493,
-                          "size": 20
+                          "cents": 0.74,
+                          "limit": 29.6,
+                          "price": 1.351,
+                          "size": 40
                         },
                         {
-                          "cents": 0.73,
-                          "limit": 8.11,
-                          "price": 1.37,
-                          "size": 11.11
+                          "cents": 0.75,
+                          "limit": 46.5,
+                          "price": 1.333,
+                          "size": 62
                         },
                         {
                           "cents": 0.81,
@@ -6699,27 +6699,27 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "844933211085621859728624230613915911892000719096144775478809557067821481985",
-                    "bookmakerChangedAt": "2027-01-01T15:56:53.191Z",
-                    "changedAt": "2027-01-01T15:56:53.239Z",
-                    "limit": 13.4,
+                    "bookmakerChangedAt": "2027-01-01T21:52:46.998Z",
+                    "changedAt": "2027-01-01T21:52:47.027Z",
+                    "limit": 29.6,
                     "playerName": null,
-                    "price": 1.493,
-                    "priceAmerican": "-203",
-                    "priceFractional": "35/71",
+                    "price": 1.351,
+                    "priceAmerican": "-285",
+                    "priceFractional": "33/94",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.67,
-                          "limit": 13.4,
-                          "price": 1.493,
-                          "size": 20
+                          "cents": 0.74,
+                          "limit": 29.6,
+                          "price": 1.351,
+                          "size": 40
                         },
                         {
-                          "cents": 0.73,
-                          "limit": 8.11,
-                          "price": 1.37,
-                          "size": 11.11
+                          "cents": 0.75,
+                          "limit": 46.5,
+                          "price": 1.333,
+                          "size": 62
                         },
                         {
                           "cents": 0.81,
@@ -6731,22 +6731,22 @@
                       "bookmakerLayOutcomeId": "844933211085621859728624230613915911892000719096144775478809557067821481984",
                       "lay": [
                         {
-                          "cents": 0.5,
-                          "limit": 5,
-                          "price": 2,
-                          "size": 10
+                          "cents": 0.54,
+                          "limit": 27,
+                          "price": 1.852,
+                          "size": 50
                         },
                         {
-                          "cents": 0.63,
-                          "limit": 12.6,
-                          "price": 1.587,
+                          "cents": 0.55,
+                          "limit": 11,
+                          "price": 1.818,
                           "size": 20
                         },
                         {
-                          "cents": 0.88,
-                          "limit": 4.4,
-                          "price": 1.136,
-                          "size": 5
+                          "cents": 0.58,
+                          "limit": 5.8,
+                          "price": 1.724,
+                          "size": 10
                         }
                       ]
                     }
@@ -6765,22 +6765,16 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "621752337893425368602214674241717892217719639559007502554413278226381012992",
-                    "bookmakerChangedAt": "2027-01-01T15:55:30.053Z",
-                    "changedAt": "2027-01-01T15:55:30.067Z",
-                    "limit": 4.05,
+                    "bookmakerChangedAt": "2027-01-01T21:54:27.365Z",
+                    "changedAt": "2027-01-01T21:54:27.422Z",
+                    "limit": 54.66,
                     "playerName": null,
-                    "price": 1.235,
-                    "priceAmerican": "-426",
-                    "priceFractional": "4/17",
+                    "price": 1.22,
+                    "priceAmerican": "-455",
+                    "priceFractional": "11/50",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
-                        {
-                          "cents": 0.81,
-                          "limit": 4.05,
-                          "price": 1.235,
-                          "size": 5
-                        },
                         {
                           "cents": 0.82,
                           "limit": 54.66,
@@ -6788,31 +6782,37 @@
                           "size": 66.66
                         },
                         {
-                          "cents": 0.85,
-                          "limit": 44.2,
-                          "price": 1.176,
-                          "size": 52
+                          "cents": 0.84,
+                          "limit": 54.6,
+                          "price": 1.19,
+                          "size": 65
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 61.33,
+                          "price": 1.149,
+                          "size": 70.49
                         }
                       ],
                       "bookmakerLayOutcomeId": "621752337893425368602214674241717892217719639559007502554413278226381012993",
                       "lay": [
                         {
-                          "cents": 0.44,
-                          "limit": 3.08,
-                          "price": 2.273,
-                          "size": 7
+                          "cents": 0.43,
+                          "limit": 2.15,
+                          "price": 2.326,
+                          "size": 5
                         },
                         {
                           "cents": 0.45,
-                          "limit": 6.75,
+                          "limit": 4.5,
                           "price": 2.222,
-                          "size": 15
+                          "size": 10
                         },
                         {
                           "cents": 0.46,
-                          "limit": 10.67,
+                          "limit": 8.1,
                           "price": 2.174,
-                          "size": 23.19
+                          "size": 17.61
                         }
                       ]
                     }
@@ -6825,43 +6825,37 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "621752337893425368602214674241717892217719639559007502554413278226381012993",
-                    "bookmakerChangedAt": "2027-01-01T15:55:30.053Z",
-                    "changedAt": "2027-01-01T15:55:30.067Z",
-                    "limit": 3.08,
+                    "bookmakerChangedAt": "2027-01-01T21:54:27.365Z",
+                    "changedAt": "2027-01-01T21:54:27.422Z",
+                    "limit": 2.15,
                     "playerName": null,
-                    "price": 2.273,
-                    "priceAmerican": "127",
-                    "priceFractional": "14/11",
+                    "price": 2.326,
+                    "priceAmerican": "133",
+                    "priceFractional": "61/46",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.44,
-                          "limit": 3.08,
-                          "price": 2.273,
-                          "size": 7
+                          "cents": 0.43,
+                          "limit": 2.15,
+                          "price": 2.326,
+                          "size": 5
                         },
                         {
                           "cents": 0.45,
-                          "limit": 6.75,
+                          "limit": 4.5,
                           "price": 2.222,
-                          "size": 15
+                          "size": 10
                         },
                         {
                           "cents": 0.46,
-                          "limit": 10.67,
+                          "limit": 8.1,
                           "price": 2.174,
-                          "size": 23.19
+                          "size": 17.61
                         }
                       ],
                       "bookmakerLayOutcomeId": "621752337893425368602214674241717892217719639559007502554413278226381012992",
                       "lay": [
-                        {
-                          "cents": 0.81,
-                          "limit": 4.05,
-                          "price": 1.235,
-                          "size": 5
-                        },
                         {
                           "cents": 0.82,
                           "limit": 54.66,
@@ -6869,10 +6863,16 @@
                           "size": 66.66
                         },
                         {
-                          "cents": 0.85,
-                          "limit": 44.2,
-                          "price": 1.176,
-                          "size": 52
+                          "cents": 0.84,
+                          "limit": 54.6,
+                          "price": 1.19,
+                          "size": 65
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 61.33,
+                          "price": 1.149,
+                          "size": 70.49
                         }
                       ]
                     }
@@ -6891,22 +6891,16 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "560007768149749768425465169698349331346714741105116320794412416629014003712",
-                    "bookmakerChangedAt": "2027-01-01T15:54:04.814Z",
-                    "changedAt": "2027-01-01T15:54:04.870Z",
-                    "limit": 4.05,
+                    "bookmakerChangedAt": "2027-01-01T21:54:02.363Z",
+                    "changedAt": "2027-01-01T21:54:02.373Z",
+                    "limit": 41,
                     "playerName": null,
-                    "price": 1.235,
-                    "priceAmerican": "-426",
-                    "priceFractional": "4/17",
+                    "price": 1.22,
+                    "priceAmerican": "-455",
+                    "priceFractional": "11/50",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
-                        {
-                          "cents": 0.81,
-                          "limit": 4.05,
-                          "price": 1.235,
-                          "size": 5
-                        },
                         {
                           "cents": 0.82,
                           "limit": 41,
@@ -6918,27 +6912,33 @@
                           "limit": 14.64,
                           "price": 1.205,
                           "size": 17.64
+                        },
+                        {
+                          "cents": 0.84,
+                          "limit": 29.4,
+                          "price": 1.19,
+                          "size": 35
                         }
                       ],
                       "bookmakerLayOutcomeId": "560007768149749768425465169698349331346714741105116320794412416629014003713",
                       "lay": [
                         {
-                          "cents": 0.44,
-                          "limit": 3.08,
-                          "price": 2.273,
+                          "cents": 0.42,
+                          "limit": 2.94,
+                          "price": 2.381,
                           "size": 7
                         },
                         {
-                          "cents": 0.45,
-                          "limit": 6.75,
-                          "price": 2.222,
-                          "size": 15
+                          "cents": 0.43,
+                          "limit": 2.15,
+                          "price": 2.326,
+                          "size": 5
                         },
                         {
-                          "cents": 0.46,
-                          "limit": 10.41,
-                          "price": 2.174,
-                          "size": 22.64
+                          "cents": 0.45,
+                          "limit": 4.5,
+                          "price": 2.222,
+                          "size": 10
                         }
                       ]
                     }
@@ -6951,43 +6951,37 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "560007768149749768425465169698349331346714741105116320794412416629014003713",
-                    "bookmakerChangedAt": "2027-01-01T15:54:04.814Z",
-                    "changedAt": "2027-01-01T15:54:04.870Z",
-                    "limit": 3.08,
+                    "bookmakerChangedAt": "2027-01-01T21:54:02.363Z",
+                    "changedAt": "2027-01-01T21:54:02.373Z",
+                    "limit": 2.94,
                     "playerName": null,
-                    "price": 2.273,
-                    "priceAmerican": "127",
-                    "priceFractional": "14/11",
+                    "price": 2.381,
+                    "priceAmerican": "138",
+                    "priceFractional": "29/21",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.44,
-                          "limit": 3.08,
-                          "price": 2.273,
+                          "cents": 0.42,
+                          "limit": 2.94,
+                          "price": 2.381,
                           "size": 7
                         },
                         {
-                          "cents": 0.45,
-                          "limit": 6.75,
-                          "price": 2.222,
-                          "size": 15
+                          "cents": 0.43,
+                          "limit": 2.15,
+                          "price": 2.326,
+                          "size": 5
                         },
                         {
-                          "cents": 0.46,
-                          "limit": 10.41,
-                          "price": 2.174,
-                          "size": 22.64
+                          "cents": 0.45,
+                          "limit": 4.5,
+                          "price": 2.222,
+                          "size": 10
                         }
                       ],
                       "bookmakerLayOutcomeId": "560007768149749768425465169698349331346714741105116320794412416629014003712",
                       "lay": [
-                        {
-                          "cents": 0.81,
-                          "limit": 4.05,
-                          "price": 1.235,
-                          "size": 5
-                        },
                         {
                           "cents": 0.82,
                           "limit": 41,
@@ -6999,6 +6993,12 @@
                           "limit": 14.64,
                           "price": 1.205,
                           "size": 17.64
+                        },
+                        {
+                          "cents": 0.84,
+                          "limit": 29.4,
+                          "price": 1.19,
+                          "size": 35
                         }
                       ]
                     }
@@ -7025,53 +7025,53 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "8116640",
-                    "bookmakerChangedAt": "2027-01-01T15:56:55.129Z",
-                    "changedAt": "2027-01-01T15:56:55.252Z",
-                    "limit": 4.2,
+                    "bookmakerChangedAt": "2027-01-01T21:53:55.642Z",
+                    "changedAt": "2027-01-01T21:53:55.780Z",
+                    "limit": 198.17,
                     "playerName": null,
-                    "price": 1.19,
-                    "priceAmerican": "-526",
-                    "priceFractional": "19/100",
+                    "price": 1.163,
+                    "priceAmerican": "-613",
+                    "priceFractional": "15/92",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.84,
-                          "limit": 4.2,
-                          "price": 1.1905,
-                          "size": 5
-                        },
-                        {
-                          "cents": 0.85,
-                          "limit": 67.16,
-                          "price": 1.1765,
-                          "size": 79.01
-                        },
-                        {
                           "cents": 0.86,
-                          "limit": 193.5,
+                          "limit": 198.17,
                           "price": 1.1628,
-                          "size": 225
+                          "size": 230.43
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 173.14,
+                          "price": 1.1494,
+                          "size": 199.01
+                        },
+                        {
+                          "cents": 0.88,
+                          "limit": 405.68,
+                          "price": 1.1364,
+                          "size": 461
                         }
                       ],
                       "bookmakerLayOutcomeId": "8116641",
                       "lay": [
                         {
                           "cents": 0.24,
-                          "limit": 30.24,
+                          "limit": 32.5,
                           "price": 4.1667,
-                          "size": 126
-                        },
-                        {
-                          "cents": 0.25,
-                          "limit": 0,
-                          "price": 4,
-                          "size": 0.01
+                          "size": 135.43
                         },
                         {
                           "cents": 0.26,
-                          "limit": 26,
+                          "limit": 13.52,
                           "price": 3.8462,
+                          "size": 52
+                        },
+                        {
+                          "cents": 0.27,
+                          "limit": 27,
+                          "price": 3.7037,
                           "size": 100
                         }
                       ]
@@ -7085,9 +7085,9 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "8116641",
-                    "bookmakerChangedAt": "2027-01-01T15:56:55.129Z",
-                    "changedAt": "2027-01-01T15:56:55.252Z",
-                    "limit": 30.24,
+                    "bookmakerChangedAt": "2027-01-01T21:53:55.642Z",
+                    "changedAt": "2027-01-01T21:53:55.780Z",
+                    "limit": 32.5,
                     "playerName": null,
                     "price": 4.167,
                     "priceAmerican": "317",
@@ -7097,42 +7097,42 @@
                       "back": [
                         {
                           "cents": 0.24,
-                          "limit": 30.24,
+                          "limit": 32.5,
                           "price": 4.1667,
-                          "size": 126
-                        },
-                        {
-                          "cents": 0.25,
-                          "limit": 0,
-                          "price": 4,
-                          "size": 0.01
+                          "size": 135.43
                         },
                         {
                           "cents": 0.26,
-                          "limit": 26,
+                          "limit": 13.52,
                           "price": 3.8462,
+                          "size": 52
+                        },
+                        {
+                          "cents": 0.27,
+                          "limit": 27,
+                          "price": 3.7037,
                           "size": 100
                         }
                       ],
                       "bookmakerLayOutcomeId": "8116640",
                       "lay": [
                         {
-                          "cents": 0.84,
-                          "limit": 4.2,
-                          "price": 1.1905,
-                          "size": 5
-                        },
-                        {
-                          "cents": 0.85,
-                          "limit": 67.16,
-                          "price": 1.1765,
-                          "size": 79.01
-                        },
-                        {
                           "cents": 0.86,
-                          "limit": 193.5,
+                          "limit": 198.17,
                           "price": 1.1628,
-                          "size": 225
+                          "size": 230.43
+                        },
+                        {
+                          "cents": 0.87,
+                          "limit": 173.14,
+                          "price": 1.1494,
+                          "size": 199.01
+                        },
+                        {
+                          "cents": 0.88,
+                          "limit": 405.68,
+                          "price": 1.1364,
+                          "size": 461
                         }
                       ]
                     }
@@ -7151,54 +7151,48 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "8116648",
-                    "bookmakerChangedAt": "2027-01-01T15:54:09.054Z",
-                    "changedAt": "2027-01-01T15:54:09.199Z",
-                    "limit": 352.32,
+                    "bookmakerChangedAt": "2027-01-01T21:52:08.253Z",
+                    "changedAt": "2027-01-01T21:52:08.425Z",
+                    "limit": 22.4,
                     "playerName": null,
-                    "price": 1.042,
-                    "priceAmerican": "-2381",
-                    "priceFractional": "4/95",
+                    "price": 1.25,
+                    "priceAmerican": "-400",
+                    "priceFractional": "1/4",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.96,
-                          "limit": 352.32,
-                          "price": 1.0417,
-                          "size": 367
+                          "cents": 0.8,
+                          "limit": 22.4,
+                          "price": 1.25,
+                          "size": 28
                         },
                         {
-                          "cents": 0.97,
-                          "limit": 970,
-                          "price": 1.0309,
-                          "size": 1000
+                          "cents": 0.86,
+                          "limit": 0.01,
+                          "price": 1.1628,
+                          "size": 0.01
                         },
                         {
-                          "cents": 0.98,
-                          "limit": 9.8,
-                          "price": 1.0204,
-                          "size": 10
+                          "cents": 0.87,
+                          "limit": 157.47,
+                          "price": 1.1494,
+                          "size": 181
                         }
                       ],
                       "bookmakerLayOutcomeId": "8116649",
                       "lay": [
                         {
-                          "cents": 0.95,
-                          "limit": 348.65,
-                          "price": 1.0526,
-                          "size": 367
+                          "cents": 0.98,
+                          "limit": 706.58,
+                          "price": 1.0204,
+                          "size": 721
                         },
                         {
-                          "cents": 0.96,
-                          "limit": 960,
-                          "price": 1.0417,
-                          "size": 1000
-                        },
-                        {
-                          "cents": 0.97,
-                          "limit": 0.01,
-                          "price": 1.0309,
-                          "size": 0.01
+                          "cents": 0.99,
+                          "limit": 24750.99,
+                          "price": 1.0101,
+                          "size": 25001
                         }
                       ]
                     }
@@ -7211,54 +7205,48 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "8116649",
-                    "bookmakerChangedAt": "2027-01-01T15:54:09.054Z",
-                    "changedAt": "2027-01-01T15:54:09.199Z",
-                    "limit": 348.65,
+                    "bookmakerChangedAt": "2027-01-01T21:52:08.253Z",
+                    "changedAt": "2027-01-01T21:52:08.425Z",
+                    "limit": 706.58,
                     "playerName": null,
-                    "price": 1.053,
-                    "priceAmerican": "-1887",
-                    "priceFractional": "5/94",
+                    "price": 1.02,
+                    "priceAmerican": "-5000",
+                    "priceFractional": "1/50",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.95,
-                          "limit": 348.65,
-                          "price": 1.0526,
-                          "size": 367
+                          "cents": 0.98,
+                          "limit": 706.58,
+                          "price": 1.0204,
+                          "size": 721
                         },
                         {
-                          "cents": 0.96,
-                          "limit": 960,
-                          "price": 1.0417,
-                          "size": 1000
-                        },
-                        {
-                          "cents": 0.97,
-                          "limit": 0.01,
-                          "price": 1.0309,
-                          "size": 0.01
+                          "cents": 0.99,
+                          "limit": 24750.99,
+                          "price": 1.0101,
+                          "size": 25001
                         }
                       ],
                       "bookmakerLayOutcomeId": "8116648",
                       "lay": [
                         {
-                          "cents": 0.96,
-                          "limit": 352.32,
-                          "price": 1.0417,
-                          "size": 367
+                          "cents": 0.8,
+                          "limit": 22.4,
+                          "price": 1.25,
+                          "size": 28
                         },
                         {
-                          "cents": 0.97,
-                          "limit": 970,
-                          "price": 1.0309,
-                          "size": 1000
+                          "cents": 0.86,
+                          "limit": 0.01,
+                          "price": 1.1628,
+                          "size": 0.01
                         },
                         {
-                          "cents": 0.98,
-                          "limit": 9.8,
-                          "price": 1.0204,
-                          "size": 10
+                          "cents": 0.87,
+                          "limit": 157.47,
+                          "price": 1.1494,
+                          "size": 181
                         }
                       ]
                     }
@@ -7277,54 +7265,48 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "8116652",
-                    "bookmakerChangedAt": "2027-01-01T15:26:26.013Z",
-                    "changedAt": "2027-01-01T15:26:26.200Z",
-                    "limit": 406.08,
+                    "bookmakerChangedAt": "2027-01-01T21:51:29.246Z",
+                    "changedAt": "2027-01-01T21:51:29.419Z",
+                    "limit": 22.4,
                     "playerName": null,
-                    "price": 1.042,
-                    "priceAmerican": "-2381",
-                    "priceFractional": "4/95",
+                    "price": 1.25,
+                    "priceAmerican": "-400",
+                    "priceFractional": "1/4",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.96,
-                          "limit": 406.08,
-                          "price": 1.0417,
-                          "size": 423
+                          "cents": 0.8,
+                          "limit": 22.4,
+                          "price": 1.25,
+                          "size": 28
                         },
                         {
-                          "cents": 0.97,
-                          "limit": 622.75,
-                          "price": 1.0309,
-                          "size": 642.01
+                          "cents": 0.86,
+                          "limit": 0.01,
+                          "price": 1.1628,
+                          "size": 0.01
                         },
                         {
-                          "cents": 0.98,
-                          "limit": 9.8,
-                          "price": 1.0204,
-                          "size": 10
+                          "cents": 0.87,
+                          "limit": 104.4,
+                          "price": 1.1494,
+                          "size": 120
                         }
                       ],
                       "bookmakerLayOutcomeId": "8116653",
                       "lay": [
                         {
-                          "cents": 0.96,
-                          "limit": 352.32,
-                          "price": 1.0417,
-                          "size": 367
-                        },
-                        {
-                          "cents": 0.97,
-                          "limit": 970.01,
-                          "price": 1.0309,
-                          "size": 1000.01
-                        },
-                        {
                           "cents": 0.98,
-                          "limit": 638.96,
+                          "limit": 681.1,
                           "price": 1.0204,
-                          "size": 652
+                          "size": 695
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 24750.99,
+                          "price": 1.0101,
+                          "size": 25001
                         }
                       ]
                     }
@@ -7337,54 +7319,48 @@
                     "active": true,
                     "betslip": null,
                     "bookmakerOutcomeId": "8116653",
-                    "bookmakerChangedAt": "2027-01-01T15:26:26.013Z",
-                    "changedAt": "2027-01-01T15:26:26.200Z",
-                    "limit": 352.32,
+                    "bookmakerChangedAt": "2027-01-01T21:51:29.246Z",
+                    "changedAt": "2027-01-01T21:51:29.419Z",
+                    "limit": 681.1,
                     "playerName": null,
-                    "price": 1.042,
-                    "priceAmerican": "-2381",
-                    "priceFractional": "4/95",
+                    "price": 1.02,
+                    "priceAmerican": "-5000",
+                    "priceFractional": "1/50",
                     "mainLine": true,
                     "exchangeMeta": {
                       "back": [
                         {
-                          "cents": 0.96,
-                          "limit": 352.32,
-                          "price": 1.0417,
-                          "size": 367
-                        },
-                        {
-                          "cents": 0.97,
-                          "limit": 970.01,
-                          "price": 1.0309,
-                          "size": 1000.01
-                        },
-                        {
                           "cents": 0.98,
-                          "limit": 638.96,
+                          "limit": 681.1,
                           "price": 1.0204,
-                          "size": 652
+                          "size": 695
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 24750.99,
+                          "price": 1.0101,
+                          "size": 25001
                         }
                       ],
                       "bookmakerLayOutcomeId": "8116652",
                       "lay": [
                         {
-                          "cents": 0.96,
-                          "limit": 406.08,
-                          "price": 1.0417,
-                          "size": 423
+                          "cents": 0.8,
+                          "limit": 22.4,
+                          "price": 1.25,
+                          "size": 28
                         },
                         {
-                          "cents": 0.97,
-                          "limit": 622.75,
-                          "price": 1.0309,
-                          "size": 642.01
+                          "cents": 0.86,
+                          "limit": 0.01,
+                          "price": 1.1628,
+                          "size": 0.01
                         },
                         {
-                          "cents": 0.98,
-                          "limit": 9.8,
-                          "price": 1.0204,
-                          "size": 10
+                          "cents": 0.87,
+                          "limit": 104.4,
+                          "price": 1.1494,
+                          "size": 120
                         }
                       ]
                     }
