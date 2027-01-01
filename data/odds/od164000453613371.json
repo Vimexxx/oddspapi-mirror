@@ -1,0 +1,1186 @@
+{
+  "ok": true,
+  "fixtureId": "od164000453613371",
+  "data": {
+    "fixtureId": "od164000453613371",
+    "participant1Id": 441600002854,
+    "participant2Id": 441600028060,
+    "sportId": 16,
+    "tournamentId": 400045,
+    "seasonId": 4400015980,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2027-01-03T09:00:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2027-01-01T07:34:29.001Z",
+    "externalProviders": {
+      "betradarId": null,
+      "mollybetId": null,
+      "opticoddsId": "202701038E6AD244",
+      "lsportsId": null,
+      "txoddsId": null,
+      "sofascoreId": 17862216,
+      "betgeniusId": null,
+      "flashscoreId": null,
+      "pinnacleId": null,
+      "oddinId": 3613371
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Team Spirit Academy",
+    "participant2Name": "Troll Division",
+    "sportName": "ESport Dota",
+    "tournamentSlug": "dota-2-esports-pro-circuit",
+    "categorySlug": "dota-2",
+    "categoryName": "Dota 2",
+    "tournamentName": "Esports Pro Circuit",
+    "bookmakerOdds": {
+      "kalshi": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "KXDOTA2GAME-27JAN030400TROSPIRITAC",
+        "fixturePath": "https://kalshi.com/markets/kxdota2game/e#kxdota2game-27jan030400trospiritac",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "KXDOTA2GAME-27JAN030400TROSPIRITAC",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2game-27jan030400trospiritac?marketTicker=kxdota2game-27jan030400trospiritac-spiritac",
+                    "bookmakerOutcomeId": "KXDOTA2GAME-27JAN030400TROSPIRITAC-SPIRITAC:yes",
+                    "bookmakerChangedAt": "2027-01-01T15:56:56.619Z",
+                    "changedAt": "2027-01-01T15:56:56.680Z",
+                    "limit": 0.91,
+                    "playerName": null,
+                    "price": 1.099,
+                    "priceAmerican": "-1010",
+                    "priceFractional": "9/91",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.91,
+                          "limit": 0.91,
+                          "price": 1.099,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.92,
+                          "limit": 0.09,
+                          "price": 1.087,
+                          "size": 0.1
+                        },
+                        {
+                          "cents": 0.93,
+                          "limit": 27.9,
+                          "price": 1.075,
+                          "size": 30
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2GAME-27JAN030400TROSPIRITAC-SPIRITAC:no",
+                      "lay": [
+                        {
+                          "cents": 0.31,
+                          "limit": 0.31,
+                          "price": 3.226,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.32,
+                          "limit": 63.36,
+                          "price": 3.125,
+                          "size": 198
+                        },
+                        {
+                          "cents": 0.33,
+                          "limit": 330,
+                          "price": 3.03,
+                          "size": 1000
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2game-27jan030400trospiritac?marketTicker=kxdota2game-27jan030400trospiritac-tro",
+                    "bookmakerOutcomeId": "KXDOTA2GAME-27JAN030400TROSPIRITAC-TRO:yes",
+                    "bookmakerChangedAt": "2027-01-01T15:56:57.759Z",
+                    "changedAt": "2027-01-01T15:56:57.831Z",
+                    "limit": 0.32,
+                    "playerName": null,
+                    "price": 3.125,
+                    "priceAmerican": "212",
+                    "priceFractional": "17/8",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.32,
+                          "limit": 0.32,
+                          "price": 3.125,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.33,
+                          "limit": 16.5,
+                          "price": 3.03,
+                          "size": 50
+                        },
+                        {
+                          "cents": 0.37,
+                          "limit": 2.96,
+                          "price": 2.703,
+                          "size": 8
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2GAME-27JAN030400TROSPIRITAC-TRO:no",
+                      "lay": [
+                        {
+                          "cents": 0.92,
+                          "limit": 0.92,
+                          "price": 1.087,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.93,
+                          "limit": 0.09,
+                          "price": 1.075,
+                          "size": 0.1
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 403.75,
+                          "price": 1.053,
+                          "size": 425
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "163": {
+            "bookmakerMarketId": "KXDOTA2TOTALMAPS-27JAN030400TROSPIRITAC",
+            "marketActive": true,
+            "outcomes": {
+              "163": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2totalmaps-27jan030400trospiritac?marketTicker=kxdota2totalmaps-27jan030400trospiritac-3",
+                    "bookmakerOutcomeId": "KXDOTA2TOTALMAPS-27JAN030400TROSPIRITAC-3:yes",
+                    "bookmakerChangedAt": "2027-01-01T08:24:28.563Z",
+                    "changedAt": "2027-01-01T08:24:28.616Z",
+                    "limit": 0.38,
+                    "playerName": null,
+                    "price": 2.632,
+                    "priceAmerican": "163",
+                    "priceFractional": "142/87",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.38,
+                          "limit": 0.38,
+                          "price": 2.632,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.39,
+                          "limit": 0.04,
+                          "price": 2.564,
+                          "size": 0.1
+                        },
+                        {
+                          "cents": 0.4,
+                          "limit": 20,
+                          "price": 2.5,
+                          "size": 50
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2TOTALMAPS-27JAN030400TROSPIRITAC-3:no",
+                      "lay": [
+                        {
+                          "cents": 0.98,
+                          "limit": 0.98,
+                          "price": 1.02,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 17.82,
+                          "price": 1.01,
+                          "size": 18
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "164": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2totalmaps-27jan030400trospiritac?marketTicker=kxdota2totalmaps-27jan030400trospiritac-3",
+                    "bookmakerOutcomeId": "KXDOTA2TOTALMAPS-27JAN030400TROSPIRITAC-3:no",
+                    "bookmakerChangedAt": "2027-01-01T08:24:28.563Z",
+                    "changedAt": "2027-01-01T08:24:28.616Z",
+                    "limit": 0.98,
+                    "playerName": null,
+                    "price": 1.02,
+                    "priceAmerican": "-5000",
+                    "priceFractional": "1/50",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.98,
+                          "limit": 0.98,
+                          "price": 1.02,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.99,
+                          "limit": 17.82,
+                          "price": 1.01,
+                          "size": 18
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2TOTALMAPS-27JAN030400TROSPIRITAC-3:yes",
+                      "lay": [
+                        {
+                          "cents": 0.38,
+                          "limit": 0.38,
+                          "price": 2.632,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.39,
+                          "limit": 0.04,
+                          "price": 2.564,
+                          "size": 0.1
+                        },
+                        {
+                          "cents": 0.4,
+                          "limit": 20,
+                          "price": 2.5,
+                          "size": 50
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-1",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2map-27jan030400trospiritac-1?marketTicker=kxdota2map-27jan030400trospiritac-1-spiritac",
+                    "bookmakerOutcomeId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-1-SPIRITAC:yes",
+                    "bookmakerChangedAt": "2027-01-01T13:55:56.716Z",
+                    "changedAt": "2027-01-01T13:55:56.780Z",
+                    "limit": 0.84,
+                    "playerName": null,
+                    "price": 1.19,
+                    "priceAmerican": "-526",
+                    "priceFractional": "19/100",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.84,
+                          "limit": 0.84,
+                          "price": 1.19,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.85,
+                          "limit": 4.25,
+                          "price": 1.176,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.86,
+                          "limit": 4.3,
+                          "price": 1.163,
+                          "size": 5
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-1-SPIRITAC:no",
+                      "lay": [
+                        {
+                          "cents": 0.49,
+                          "limit": 0.49,
+                          "price": 2.041,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.5,
+                          "limit": 0.03,
+                          "price": 2,
+                          "size": 0.05
+                        },
+                        {
+                          "cents": 0.54,
+                          "limit": 0.54,
+                          "price": 1.852,
+                          "size": 1
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2map-27jan030400trospiritac-1?marketTicker=kxdota2map-27jan030400trospiritac-1-tro",
+                    "bookmakerOutcomeId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-1-TRO:yes",
+                    "bookmakerChangedAt": "2027-01-01T15:51:43.778Z",
+                    "changedAt": "2027-01-01T15:51:43.840Z",
+                    "limit": 0.48,
+                    "playerName": null,
+                    "price": 2.083,
+                    "priceAmerican": "108",
+                    "priceFractional": "13/12",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.48,
+                          "limit": 0.48,
+                          "price": 2.083,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.49,
+                          "limit": 0.05,
+                          "price": 2.041,
+                          "size": 0.1
+                        },
+                        {
+                          "cents": 0.6,
+                          "limit": 60,
+                          "price": 1.667,
+                          "size": 100
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-1-TRO:no",
+                      "lay": [
+                        {
+                          "cents": 0.88,
+                          "limit": 0.88,
+                          "price": 1.136,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.89,
+                          "limit": 0.89,
+                          "price": 1.124,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.9,
+                          "limit": 0.9,
+                          "price": 1.111,
+                          "size": 1
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-2",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2map-27jan030400trospiritac-2?marketTicker=kxdota2map-27jan030400trospiritac-2-spiritac",
+                    "bookmakerOutcomeId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-2-SPIRITAC:yes",
+                    "bookmakerChangedAt": "2027-01-01T15:16:36.914Z",
+                    "changedAt": "2027-01-01T15:16:37.010Z",
+                    "limit": 0.74,
+                    "playerName": null,
+                    "price": 1.351,
+                    "priceAmerican": "-285",
+                    "priceFractional": "33/94",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.74,
+                          "limit": 0.74,
+                          "price": 1.351,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.75,
+                          "limit": 3.04,
+                          "price": 1.333,
+                          "size": 4.05
+                        },
+                        {
+                          "cents": 0.76,
+                          "limit": 6.88,
+                          "price": 1.316,
+                          "size": 9.05
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-2-SPIRITAC:no",
+                      "lay": [
+                        {
+                          "cents": 0.54,
+                          "limit": 0.54,
+                          "price": 1.852,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.55,
+                          "limit": 0.05,
+                          "price": 1.818,
+                          "size": 0.1
+                        },
+                        {
+                          "cents": 0.57,
+                          "limit": 5.7,
+                          "price": 1.754,
+                          "size": 10
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": "https://kalshi.com/markets/kx/pro/kxdota2map-27jan030400trospiritac-2?marketTicker=kxdota2map-27jan030400trospiritac-2-tro",
+                    "bookmakerOutcomeId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-2-TRO:yes",
+                    "bookmakerChangedAt": "2027-01-01T15:43:47.428Z",
+                    "changedAt": "2027-01-01T15:43:47.487Z",
+                    "limit": 0.6,
+                    "playerName": null,
+                    "price": 1.667,
+                    "priceAmerican": "-150",
+                    "priceFractional": "2/3",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.6,
+                          "limit": 0.6,
+                          "price": 1.667,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.61,
+                          "limit": 0.06,
+                          "price": 1.639,
+                          "size": 0.1
+                        },
+                        {
+                          "cents": 0.64,
+                          "limit": 6.4,
+                          "price": 1.562,
+                          "size": 10
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "KXDOTA2MAP-27JAN030400TROSPIRITAC-2-TRO:no",
+                      "lay": [
+                        {
+                          "cents": 0.76,
+                          "limit": 0.76,
+                          "price": 1.316,
+                          "size": 1
+                        },
+                        {
+                          "cents": 0.77,
+                          "limit": 0.08,
+                          "price": 1.299,
+                          "size": 0.1
+                        },
+                        {
+                          "cents": 0.8,
+                          "limit": 0.8,
+                          "price": 1.25,
+                          "size": 1
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "polymarket": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "1645781",
+        "fixturePath": "https://polymarket.com/event/dota2-spirit1-trolld-2027-01-03",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "8155755",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "789966578846827376931327570919429064705590511654583861872921291908225957888",
+                    "bookmakerChangedAt": "2027-01-01T15:56:55.891Z",
+                    "changedAt": "2027-01-01T15:56:55.927Z",
+                    "limit": 9.2,
+                    "playerName": null,
+                    "price": 1.087,
+                    "priceAmerican": "-1149",
+                    "priceFractional": "2/23",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.92,
+                          "limit": 9.2,
+                          "price": 1.087,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.94,
+                          "limit": 24.44,
+                          "price": 1.064,
+                          "size": 26
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 15.19,
+                          "price": 1.053,
+                          "size": 15.99
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "789966578846827376931327570919429064705590511654583861872921291908225957889",
+                      "lay": [
+                        {
+                          "cents": 0.23,
+                          "limit": 3.37,
+                          "price": 4.348,
+                          "size": 14.67
+                        },
+                        {
+                          "cents": 0.25,
+                          "limit": 1.25,
+                          "price": 4,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.26,
+                          "limit": 439.44,
+                          "price": 3.846,
+                          "size": 1690.14
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "789966578846827376931327570919429064705590511654583861872921291908225957889",
+                    "bookmakerChangedAt": "2027-01-01T15:56:55.891Z",
+                    "changedAt": "2027-01-01T15:56:55.927Z",
+                    "limit": 3.37,
+                    "playerName": null,
+                    "price": 4.348,
+                    "priceAmerican": "335",
+                    "priceFractional": "77/23",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.23,
+                          "limit": 3.37,
+                          "price": 4.348,
+                          "size": 14.67
+                        },
+                        {
+                          "cents": 0.25,
+                          "limit": 1.25,
+                          "price": 4,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.26,
+                          "limit": 439.44,
+                          "price": 3.846,
+                          "size": 1690.14
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "789966578846827376931327570919429064705590511654583861872921291908225957888",
+                      "lay": [
+                        {
+                          "cents": 0.92,
+                          "limit": 9.2,
+                          "price": 1.087,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.94,
+                          "limit": 24.44,
+                          "price": 1.064,
+                          "size": 26
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 15.19,
+                          "price": 1.053,
+                          "size": 15.99
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "163": {
+            "bookmakerMarketId": "8155756",
+            "marketActive": true,
+            "outcomes": {
+              "163": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "637909616805683913181291800040094644587921985975457220297169019544038014976",
+                    "bookmakerChangedAt": "2027-01-01T15:55:27.613Z",
+                    "changedAt": "2027-01-01T15:55:27.638Z",
+                    "limit": 352.38,
+                    "playerName": null,
+                    "price": 2.703,
+                    "priceAmerican": "170",
+                    "priceFractional": "109/64",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.37,
+                          "limit": 352.38,
+                          "price": 2.703,
+                          "size": 952.38
+                        },
+                        {
+                          "cents": 0.88,
+                          "limit": 4.4,
+                          "price": 1.136,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.89,
+                          "limit": 11.5,
+                          "price": 1.124,
+                          "size": 12.92
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "637909616805683913181291800040094644587921985975457220297169019544038014977",
+                      "lay": [
+                        {
+                          "cents": 0.91,
+                          "limit": 4.55,
+                          "price": 1.099,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.94,
+                          "limit": 18.43,
+                          "price": 1.064,
+                          "size": 19.61
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 93.1,
+                          "price": 1.053,
+                          "size": 98
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "164": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "637909616805683913181291800040094644587921985975457220297169019544038014977",
+                    "bookmakerChangedAt": "2027-01-01T15:55:27.613Z",
+                    "changedAt": "2027-01-01T15:55:27.638Z",
+                    "limit": 4.55,
+                    "playerName": null,
+                    "price": 1.099,
+                    "priceAmerican": "-1010",
+                    "priceFractional": "9/91",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.91,
+                          "limit": 4.55,
+                          "price": 1.099,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.94,
+                          "limit": 18.43,
+                          "price": 1.064,
+                          "size": 19.61
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 93.1,
+                          "price": 1.053,
+                          "size": 98
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "637909616805683913181291800040094644587921985975457220297169019544038014976",
+                      "lay": [
+                        {
+                          "cents": 0.37,
+                          "limit": 352.38,
+                          "price": 2.703,
+                          "size": 952.38
+                        },
+                        {
+                          "cents": 0.88,
+                          "limit": 4.4,
+                          "price": 1.136,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.89,
+                          "limit": 11.5,
+                          "price": 1.124,
+                          "size": 12.92
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1647": {
+            "bookmakerMarketId": "8155753",
+            "marketActive": true,
+            "outcomes": {
+              "1647": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "476999183465378503047017963924143415282685101638832426715331908013142310912",
+                    "bookmakerChangedAt": "2027-01-01T15:55:41.918Z",
+                    "changedAt": "2027-01-01T15:55:41.945Z",
+                    "limit": 8.55,
+                    "playerName": null,
+                    "price": 1.087,
+                    "priceAmerican": "-1149",
+                    "priceFractional": "2/23",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.92,
+                          "limit": 8.55,
+                          "price": 1.087,
+                          "size": 9.29
+                        },
+                        {
+                          "cents": 0.93,
+                          "limit": 32.55,
+                          "price": 1.075,
+                          "size": 35
+                        },
+                        {
+                          "cents": 0.94,
+                          "limit": 8.21,
+                          "price": 1.064,
+                          "size": 8.73
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "476999183465378503047017963924143415282685101638832426715331908013142310913",
+                      "lay": [
+                        {
+                          "cents": 0.49,
+                          "limit": 11.61,
+                          "price": 2.041,
+                          "size": 23.69
+                        },
+                        {
+                          "cents": 0.5,
+                          "limit": 350,
+                          "price": 2,
+                          "size": 700
+                        },
+                        {
+                          "cents": 0.76,
+                          "limit": 31.16,
+                          "price": 1.316,
+                          "size": 41
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1648": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "476999183465378503047017963924143415282685101638832426715331908013142310913",
+                    "bookmakerChangedAt": "2027-01-01T15:55:41.918Z",
+                    "changedAt": "2027-01-01T15:55:41.945Z",
+                    "limit": 11.61,
+                    "playerName": null,
+                    "price": 2.041,
+                    "priceAmerican": "104",
+                    "priceFractional": "76/73",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.49,
+                          "limit": 11.61,
+                          "price": 2.041,
+                          "size": 23.69
+                        },
+                        {
+                          "cents": 0.5,
+                          "limit": 350,
+                          "price": 2,
+                          "size": 700
+                        },
+                        {
+                          "cents": 0.76,
+                          "limit": 31.16,
+                          "price": 1.316,
+                          "size": 41
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "476999183465378503047017963924143415282685101638832426715331908013142310912",
+                      "lay": [
+                        {
+                          "cents": 0.92,
+                          "limit": 8.55,
+                          "price": 1.087,
+                          "size": 9.29
+                        },
+                        {
+                          "cents": 0.93,
+                          "limit": 32.55,
+                          "price": 1.075,
+                          "size": 35
+                        },
+                        {
+                          "cents": 0.94,
+                          "limit": 8.21,
+                          "price": 1.064,
+                          "size": 8.73
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "1649": {
+            "bookmakerMarketId": "8155754",
+            "marketActive": true,
+            "outcomes": {
+              "1649": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "576058825219852765297686086580519565261450510368979309444844293230402994176",
+                    "bookmakerChangedAt": "2027-01-01T15:56:10.941Z",
+                    "changedAt": "2027-01-01T15:56:10.980Z",
+                    "limit": 8.1,
+                    "playerName": null,
+                    "price": 1.235,
+                    "priceAmerican": "-426",
+                    "priceFractional": "4/17",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.81,
+                          "limit": 8.1,
+                          "price": 1.235,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.84,
+                          "limit": 4.2,
+                          "price": 1.19,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.85,
+                          "limit": 45.05,
+                          "price": 1.176,
+                          "size": 53
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "576058825219852765297686086580519565261450510368979309444844293230402994177",
+                      "lay": [
+                        {
+                          "cents": 0.51,
+                          "limit": 10.26,
+                          "price": 1.961,
+                          "size": 20.11
+                        },
+                        {
+                          "cents": 0.63,
+                          "limit": 6.3,
+                          "price": 1.587,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.71,
+                          "limit": 37.63,
+                          "price": 1.408,
+                          "size": 53
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "1650": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "576058825219852765297686086580519565261450510368979309444844293230402994177",
+                    "bookmakerChangedAt": "2027-01-01T15:56:10.941Z",
+                    "changedAt": "2027-01-01T15:56:10.980Z",
+                    "limit": 10.26,
+                    "playerName": null,
+                    "price": 1.961,
+                    "priceAmerican": "-104",
+                    "priceFractional": "74/77",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.51,
+                          "limit": 10.26,
+                          "price": 1.961,
+                          "size": 20.11
+                        },
+                        {
+                          "cents": 0.63,
+                          "limit": 6.3,
+                          "price": 1.587,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.71,
+                          "limit": 37.63,
+                          "price": 1.408,
+                          "size": 53
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "576058825219852765297686086580519565261450510368979309444844293230402994176",
+                      "lay": [
+                        {
+                          "cents": 0.81,
+                          "limit": 8.1,
+                          "price": 1.235,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.84,
+                          "limit": 4.2,
+                          "price": 1.19,
+                          "size": 5
+                        },
+                        {
+                          "cents": 0.85,
+                          "limit": 45.05,
+                          "price": 1.176,
+                          "size": 53
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "polymarket.us": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "475418",
+        "fixturePath": "https://polymarket.us/sports/dota-2/dota2-tsa-tdr-2027-01-03",
+        "suspended": false,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "4058862",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "8116658",
+                    "bookmakerChangedAt": "2027-01-01T15:56:57.206Z",
+                    "changedAt": "2027-01-01T15:56:57.469Z",
+                    "limit": 26.46,
+                    "playerName": null,
+                    "price": 1.064,
+                    "priceAmerican": "-1562",
+                    "priceFractional": "5/78",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.94,
+                          "limit": 26.46,
+                          "price": 1.0638,
+                          "size": 28.15
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 0.01,
+                          "price": 1.0526,
+                          "size": 0.01
+                        },
+                        {
+                          "cents": 0.96,
+                          "limit": 96,
+                          "price": 1.0417,
+                          "size": 100
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "8116659",
+                      "lay": [
+                        {
+                          "cents": 0.31,
+                          "limit": 9.3,
+                          "price": 3.2258,
+                          "size": 30
+                        },
+                        {
+                          "cents": 0.32,
+                          "limit": 3.2,
+                          "price": 3.125,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.58,
+                          "limit": 0.01,
+                          "price": 1.7241,
+                          "size": 0.01
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": true,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "8116659",
+                    "bookmakerChangedAt": "2027-01-01T15:56:57.206Z",
+                    "changedAt": "2027-01-01T15:56:57.469Z",
+                    "limit": 9.3,
+                    "playerName": null,
+                    "price": 3.226,
+                    "priceAmerican": "223",
+                    "priceFractional": "187/84",
+                    "mainLine": true,
+                    "exchangeMeta": {
+                      "back": [
+                        {
+                          "cents": 0.31,
+                          "limit": 9.3,
+                          "price": 3.2258,
+                          "size": 30
+                        },
+                        {
+                          "cents": 0.32,
+                          "limit": 3.2,
+                          "price": 3.125,
+                          "size": 10
+                        },
+                        {
+                          "cents": 0.58,
+                          "limit": 0.01,
+                          "price": 1.7241,
+                          "size": 0.01
+                        }
+                      ],
+                      "bookmakerLayOutcomeId": "8116658",
+                      "lay": [
+                        {
+                          "cents": 0.94,
+                          "limit": 26.46,
+                          "price": 1.0638,
+                          "size": 28.15
+                        },
+                        {
+                          "cents": 0.95,
+                          "limit": 0.01,
+                          "price": 1.0526,
+                          "size": 0.01
+                        },
+                        {
+                          "cents": 0.96,
+                          "limit": 96,
+                          "price": 1.0417,
+                          "size": 100
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
