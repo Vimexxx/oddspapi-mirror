@@ -1,0 +1,140 @@
+{
+  "ok": true,
+  "fixtureId": "od164002663627176",
+  "data": {
+    "fixtureId": "od164002663627176",
+    "participant1Id": 441600026790,
+    "participant2Id": 441600025592,
+    "sportId": 16,
+    "tournamentId": 400266,
+    "seasonId": 4400016215,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2027-01-02T08:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2027-01-02T08:10:09.934Z",
+    "externalProviders": {
+      "betradarId": null,
+      "mollybetId": null,
+      "opticoddsId": null,
+      "lsportsId": null,
+      "txoddsId": null,
+      "sofascoreId": null,
+      "betgeniusId": null,
+      "flashscoreId": null,
+      "pinnacleId": null,
+      "oddinId": 3627176
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "DayOne",
+    "participant2Name": "Team Kinetix",
+    "sportName": "ESport Dota",
+    "tournamentSlug": "dota-2-dreamleague-season-31-southeast-asia-open-qualifier-1",
+    "categorySlug": "dota-2",
+    "categoryName": "Dota 2",
+    "tournamentName": "DreamLeague Season 31: Southeast Asia Open Qualifier 1",
+    "bookmakerOdds": {
+      "fonbet": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "71263255",
+        "fixturePath": "https://fonbet.com/sports/esports/147371/71263255",
+        "suspended": true,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "161",
+            "marketActive": true,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "71263255:921",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2027-01-02T09:16:53.347Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 5.1,
+                    "priceAmerican": "410",
+                    "priceFractional": "41/10",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "71263255:923",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2027-01-02T09:16:53.347Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.13,
+                    "priceAmerican": "-769",
+                    "priceFractional": "13/100",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "hardrockbet": {
+        "bookmakerIsActive": true,
+        "bookmakerFixtureId": "6943064025137807784",
+        "fixturePath": "https://app.hardrock.bet/home/competition/e/6943064025137807784",
+        "suspended": true,
+        "markets": {
+          "161": {
+            "bookmakerMarketId": "433240334347141547",
+            "marketActive": false,
+            "outcomes": {
+              "161": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "6256394652537192875",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2027-01-02T09:09:14.688Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 1.286,
+                    "priceAmerican": "-350",
+                    "priceFractional": "2/7",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              },
+              "162": {
+                "players": {
+                  "0": {
+                    "active": false,
+                    "betslip": null,
+                    "bookmakerOutcomeId": "2624241553062887851",
+                    "bookmakerChangedAt": null,
+                    "changedAt": "2027-01-02T09:09:14.688Z",
+                    "limit": null,
+                    "playerName": null,
+                    "price": 3.4,
+                    "priceAmerican": "240",
+                    "priceFractional": "12/5",
+                    "mainLine": true,
+                    "exchangeMeta": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
